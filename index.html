@@ -3,16 +3,299 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#10374e">
+  <meta name="theme-color" content="#1F3A5F">
+  <meta name="version" content="PeakHorizonsSenior5">
   <meta name="description" content="Find trusted national resources for senior care, disability support, aging at home, transportation, benefits and independent living. A free nationwide resource hub from Peak Horizons.">
   <title>Peak Horizons | Senior & Disability Services Nationwide</title>
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
-  <script defer src="script.js"></script>
+  <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTUiIGZpbGw9IiMxMDM3NGUiLz48cGF0aCBkPSJNNyA0NSAyMyAyNGwxMSAxNCA5LTEzIDE1IDIwIiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0xMCA1MGg0NCIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSI0OCIgY3k9IjE0IiByPSI2IiBmaWxsPSIjZWJiYjZjIi8+PC9zdmc+Cg==" type="image/svg+xml">
+  <style>
+:root {--navy:#10374e;--deep:#0b2d40;--teal:#337f83;--teal-dark:#206a70;--sage:#eaf4ed;--sand:#f6ede2;--gold:#ebbb6c;--paper:#fdfcf9;--ink:#18384a;--muted:#5a6d76;--border:#dfe9e6;--shadow:0 18px 50px rgba(16,55,78,.09);--radius:20px;scroll-behavior:smooth;}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button,select,input{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #d49c45;outline-offset:3px}img,svg{max-width:100%}h1,h2,h3,p{margin-top:0}h1,h2,h3{line-height:1.15;letter-spacing:-.035em}h1{font-size:clamp(2.8rem,5.3vw,5.35rem)}h2{font-size:clamp(2.1rem,3.4vw,3.6rem)}h3{font-size:1.25rem}p{color:var(--muted)}.container{width:min(1190px,calc(100% - 48px));margin:0 auto}.section-pad{padding:90px 0}.skip-link{position:absolute;top:-100px;left:12px;padding:10px;background:#fff;z-index:1000}.skip-link:focus{top:12px}.announcement{background:var(--deep);color:#dfeee8;padding:9px 18px;text-align:center;font-size:12px;letter-spacing:.015em;display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap}.announcement a{color:#f8d69b;text-decoration:underline;text-underline-offset:3px}.ann-dot{width:7px;height:7px;background:#94cba9;border-radius:50%;display:inline-block}.site-header{position:relative;z-index:12;background:#fff;box-shadow:0 3px 16px #143b4810}.header-inner{min-height:92px;display:flex;align-items:center;justify-content:space-between;gap:35px}.brand{display:flex;align-items:center;gap:11px;min-width:255px;color:var(--navy)}.brand-icon{height:49px;width:49px;border-radius:14px;display:grid;place-items:center;background:var(--navy);color:#fff;padding:7px}.brand-icon svg{width:37px;height:37px}.brand-wordmark{display:flex;flex-direction:column;gap:0;white-space:nowrap}.brand-wordmark strong{font-size:20px;line-height:1.25;letter-spacing:.09em;font-weight:850}.brand-wordmark small{font-size:9px;font-weight:800;letter-spacing:.125em;color:#56757e}.nav-links{display:flex;align-items:center;gap:25px;font-size:13px;font-weight:750;color:#405966}.nav-links>a:not(.nav-cta):hover{color:var(--teal)}.nav-cta{background:var(--navy);color:#fff;padding:13px 21px;border-radius:9px;white-space:nowrap}.nav-cta:hover{background:var(--teal-dark)}.mobile-menu{display:none}.hero{position:relative;overflow:hidden;background:linear-gradient(113deg,#f4f9f5 0%,#edf6f3 48%,#dfeee5 100%)}.hero-grid{min-height:626px;display:grid;grid-template-columns:1.12fr 1fr;align-items:center;gap:5px;padding:45px 0 56px}.hero-content{position:relative;z-index:2;padding-bottom:18px}.eyebrow,.section-label{display:inline-flex;align-items:center;gap:8px;text-transform:uppercase;font-size:12px;font-weight:850;letter-spacing:.17em;color:var(--teal-dark)}.eyebrow{padding:8px 13px;background:#dcece7;border-radius:30px;margin-bottom:24px}.eyebrow-symbol{color:#bb8b41}h1{color:var(--navy);font-weight:820;margin-bottom:22px;letter-spacing:-.055em}h1 span{color:var(--teal)}.hero-subtitle{font-size:18px;line-height:1.75;max-width:550px}.hero-actions{display:flex;align-items:center;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:17px;min-height:50px;padding:12px 20px;border:1px solid transparent;border-radius:10px;font-weight:800;font-size:14px;line-height:1.3;transition:transform .16s,background .16s;color:var(--navy)}.btn:hover{transform:translateY(-2px)}.btn-primary{background:var(--navy);color:#fff}.btn-primary:hover{background:#19536d}.btn-secondary{background:var(--teal-dark);color:#fff}.btn-quiet{background:#fff9;border-color:#c6ddd7}.hero-trust{display:flex;align-items:center;gap:12px;margin-top:45px}.trust-icon{width:35px;height:35px;border-radius:50%;background:#e6b866;display:grid;place-items:center;color:var(--navy);font-weight:900;flex:none}.hero-trust p{font-size:12px;margin:0;line-height:1.65}.hero-trust strong{color:#29485a}.hero-art{position:relative;width:100%;min-height:500px;display:flex;align-items:center;justify-content:center}.community-illustration{width:100%;max-width:620px;filter:drop-shadow(0 16px 22px #3d716522)}.art-note{position:absolute;background:#fff;border:1px solid #dfebe5;box-shadow:var(--shadow);border-radius:12px;padding:12px 15px;display:flex;align-items:center;gap:10px}.art-note-top{right:0;top:18px}.art-note-bottom{left:0;bottom:8px}.art-note-icon{display:grid;place-items:center;width:35px;height:35px;border-radius:9px;background:#f8e5c2;color:#b07624;font-size:23px;font-weight:800}.art-note-icon.green{background:#e6f3e8;color:#3f9873}.art-note strong{display:block;font-size:12px;line-height:1.5}.art-note small{display:block;color:#668087;font-size:11px}.hero-bottom-wave{position:absolute;bottom:-1px;left:0;right:0;height:19px;background:var(--paper);clip-path:polygon(0 60%,15% 30%,30% 60%,45% 20%,60% 60%,80% 30%,100% 60%,100% 100%,0 100%)}
+.search-section{padding-top:72px;padding-bottom:80px}.search-shell{background:#fff;border:1px solid #e0ebe7;box-shadow:var(--shadow);border-radius:24px;padding:34px 38px}.section-top{display:flex;align-items:flex-start;justify-content:space-between;gap:30px;margin-bottom:26px}.section-top h2{font-size:clamp(1.7rem,2.6vw,2.55rem);margin:10px 0}.section-top p{font-size:14px;margin:0}.search-pill{flex:none;margin-top:13px;border:1px solid #d4e8d9;background:#eaf5ec;color:#35694a;border-radius:25px;padding:7px 13px;font-size:11px;font-weight:800}.search-form{display:grid;grid-template-columns:1.55fr 1.2fr .87fr auto;gap:12px;align-items:end}.field-group{display:flex;flex-direction:column;gap:7px}.field-group label,.business-form label{font-size:12px;font-weight:850;color:#29495a}.field-group label span{font-weight:500;color:#758993}.field-group select,.field-group input,.business-form input,.business-form select{min-width:0;height:52px;border-radius:9px;border:1px solid #ccdcd8;background:#fff;padding:0 12px;color:#264757;appearance:none}.field-group select,.business-form select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23536d77' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;padding-right:35px}.find-button{height:52px;min-width:128px}.search-lower{display:flex;align-items:center;gap:12px;margin-top:18px;font-size:12px;color:#73838c}.text-button{border:0;background:none;color:var(--teal-dark);font-weight:800;padding:4px 0;font-size:12px}.text-button span{font-size:20px;vertical-align:middle}.form-error{color:#b2362c;background:#fff2f0;padding:10px 12px;border-radius:7px;margin:12px 0 0;font-size:13px}.search-results{margin-top:18px;background:#f3faf7;border:1px solid #cfe3d8;border-radius:20px;padding:27px 31px}.results-heading{display:flex;justify-content:space-between;gap:15px;align-items:start}.results-heading h3{font-size:28px;color:var(--navy);margin:10px 0 7px}.results-heading p{margin-bottom:22px}.close-results{border:0;border-radius:50%;background:#fff;width:38px;height:38px;font-size:24px;display:grid;place-items:center;color:#29495a}.results-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.result-item{background:#fff;border:1px solid #dbe9e3;border-radius:13px;padding:20px;display:flex;flex-direction:column;gap:8px}.result-item small{color:#4a827c;letter-spacing:.1em;font-weight:800;font-size:10px}.result-item strong{font-size:17px;line-height:1.3}.result-item p{font-size:13px;line-height:1.6;margin:0 0 7px;flex:1}.result-item a{color:#1e636e;font-size:13px;font-weight:800;text-decoration:underline;text-underline-offset:3px}.results-action{display:flex;gap:15px;align-items:center;flex-wrap:wrap;margin-top:19px}.btn-link{background:transparent;border:0;padding:10px;color:#1a5c66}.results-disclaimer{margin:13px 0 0;font-size:11px;line-height:1.6}.category-section{background:#f5f8f7}.section-heading-row{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:31px}.section-heading-row h2{margin:11px 0}.section-heading-row p{margin:0}.plain-link{color:#296975;font-weight:850;font-size:13px;white-space:nowrap}.category-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.category-card{text-align:left;border:1px solid #e0e9e5;background:#fff;min-height:187px;padding:23px;border-radius:16px;display:flex;flex-direction:column;align-items:flex-start;gap:14px;transition:box-shadow .2s,transform .2s,border-color .2s;color:var(--ink)}.category-card:hover{box-shadow:0 10px 28px #16465f1a;transform:translateY(-3px);border-color:#b2d1c7}.category-card .cat-icon{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;font-size:25px;color:#286d77;background:#e8f2ef}.category-card:nth-child(4n+2) .cat-icon{background:#f7ead7;color:#996b24}.category-card:nth-child(4n+3) .cat-icon{background:#edf0fa;color:#61729a}.category-card:nth-child(4n) .cat-icon{background:#f9eae4;color:#a16b59}.category-card strong{font-size:15px;line-height:1.3}.category-card small{font-size:11px;color:#5f797f}.cat-arrow{margin-left:auto;margin-top:auto;color:#27717b;font-size:20px}.callout-section{padding:50px 0;background:#f5f8f7}.reassurance-banner{background:var(--navy);border-radius:22px;padding:34px 43px;display:flex;align-items:center;gap:25px}.reassurance-icon{width:68px;height:68px;border-radius:19px;background:#28536b;color:#f5bd8d;font-size:34px;display:grid;place-items:center;flex:none}.reassurance-banner h2{color:#fff;font-size:24px;margin:0 0 8px}.reassurance-banner p{color:#d5e5e5;margin:0;font-size:13px;max-width:670px}.btn-white{background:#fff;white-space:nowrap;margin-left:auto}.resources-section{background:#fff}.section-heading.centered{text-align:center;max-width:730px;margin:0 auto 40px}.section-heading h2{margin:13px 0}.resources-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:19px}.resource-card{display:block;border:1px solid #e1eae6;border-radius:17px;padding:26px;background:#fff;transition:transform .2s,box-shadow .2s}.resource-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}.resource-icon{display:grid;place-items:center;width:50px;height:50px;border-radius:13px;font-size:24px;font-weight:800;margin-bottom:17px}.resource-icon.sage{background:#e4f1e5;color:#398466}.resource-icon.blue{background:#e3f2f4;color:#287989}.resource-icon.gold{background:#fff0d5;color:#a77d2e}.resource-icon.lavender{background:#ecebfa;color:#6964a5}.resource-icon.peach{background:#fcece6;color:#ad7458}.resource-icon.sky{background:#e9f3fa;color:#477d9d}.resource-type{font-size:10px;letter-spacing:.13em;font-weight:900;color:#53827e}.resource-card h3{margin:8px 0 10px;font-size:20px}.resource-card p{font-size:13px;min-height:63px}.resource-link{display:block;color:#28707a;font-size:13px;font-weight:850;margin-top:20px}.how-section{background:#eaf3ef}.how-inner{display:grid;grid-template-columns:1fr 1fr;gap:100px;align-items:center}.how-left h2{margin:14px 0 20px}.how-left p{font-size:15px;line-height:1.8;max-width:480px}.how-left .btn{margin-top:15px}.how-steps{border-left:2px solid #b8d6cb;padding-left:35px}.how-step{display:flex;gap:25px;margin-bottom:33px}.how-step:last-child{margin-bottom:0}.how-step>span{color:#46928f;font-size:22px;font-weight:900;flex:none}.how-step h3{font-size:17px;margin:5px 0 7px}.how-step p{font-size:13px;margin:0}.business-section{background:#fff}.business-grid{display:grid;grid-template-columns:1fr 455px;gap:96px;align-items:center}.business-copy h2{margin:12px 0 20px}.business-copy>p{line-height:1.8;font-size:15px}.business-points{display:flex;flex-direction:column;gap:13px;margin:28px 0}.business-points>div{display:flex;gap:12px;align-items:center;font-size:14px;font-weight:750;color:#335662}.checkmark{border-radius:50%;width:24px;height:24px;background:#e9f5eb;color:#44835b;display:grid;place-items:center;flex:none;font-size:12px}.business-small{font-size:12px!important;color:#697d81}.business-form-card{border-radius:20px;border:1px solid #d7e6df;padding:27px;box-shadow:var(--shadow);background:#fbfdfc}.form-heading{display:flex;gap:13px;align-items:center;margin-bottom:21px}.form-heading-icon{display:grid;place-items:center;width:42px;height:42px;background:#d9ece6;color:#206a70;border-radius:10px;font-size:22px}.form-heading h3{margin:0 0 5px}.form-heading p{margin:0;font-size:12px}.business-form{display:flex;flex-direction:column;gap:9px}.business-form label:not(:first-child){margin-top:6px}.business-form input,.business-form select{background-color:#fff}.business-submit{width:100%;margin-top:16px}.form-help{font-size:11px;text-align:center;margin:2px 0 0}.business-status{font-size:12px;font-weight:650;margin:0;color:#275e57}.footer{background:var(--deep);color:#fff;padding:53px 0 24px}.footer-top{display:grid;grid-template-columns:2.4fr 1fr 1fr;gap:35px;padding-bottom:43px}.footer-logo{color:#fff}.footer-logo .brand-icon{background:#25546c}.footer-logo .brand-wordmark small{color:#c4d9df}.footer-brand p{color:#d0dee1;max-width:350px;font-size:13px;margin:20px 0}.footer-nav{display:flex;flex-direction:column;gap:11px}.footer-nav strong{font-size:14px;margin-bottom:7px}.footer-nav a{font-size:13px;color:#cfdee0}.footer-nav a:hover{text-decoration:underline}.footer-bottom{display:flex;justify-content:space-between;gap:30px;border-top:1px solid #2e5264;padding-top:23px}.footer-bottom p{font-size:11px;line-height:1.6;color:#b7cbd0;margin:0;max-width:480px}.floating-tools{position:fixed;right:15px;bottom:15px;z-index:13}.floating-tools button{border:1px solid #b4cbd0;background:#fff;border-radius:12px;box-shadow:0 7px 20px #173d472d;min-width:44px;min-height:44px;color:var(--navy);font-weight:900;font-size:18px}.floating-tools span{font-size:12px}.large-text{font-size:19px}.large-text .nav-links,.large-text .category-card small,.large-text .resource-card p,.large-text .how-step p,.large-text .business-copy p,.large-text .field-group label,.large-text .results-disclaimer,.large-text .resource-type{font-size:1em}.large-text .hero-subtitle{font-size:21px}
+@media(max-width:1100px){.nav-links{gap:13px}.nav-links a{font-size:12px}.brand{min-width:220px}.brand-wordmark strong{font-size:18px}.brand-icon{width:44px;height:44px}.hero-grid{grid-template-columns:1fr 1fr}.hero-art{min-height:400px}.art-note-top{right:-8px}.art-note-bottom{left:0}.business-grid{gap:45px}.search-form{grid-template-columns:1.3fr 1fr .9fr}.find-button{grid-column:1/-1}}
+@media(max-width:850px){.header-inner{min-height:76px}.mobile-menu{display:flex;flex-direction:column;gap:5px;border:1px solid #cedddc;background:#fff;border-radius:9px;padding:12px}.mobile-menu span{display:block;width:21px;height:2px;background:var(--navy)}.nav-links{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;padding:18px 24px;box-shadow:0 13px 16px #122c3a18;flex-direction:column;align-items:stretch;gap:9px}.nav-links.open{display:flex}.nav-links a{font-size:15px;padding:8px}.nav-cta{text-align:center}.hero-grid{grid-template-columns:1fr;padding-top:58px;gap:0}.hero-art{max-width:570px;margin:auto;height:420px;min-height:0}.hero-content{padding-bottom:0}.hero-trust{margin-top:27px}.category-grid{grid-template-columns:repeat(3,1fr)}.resources-grid{grid-template-columns:repeat(2,1fr)}.how-inner{gap:38px}.reassurance-banner{padding:27px;gap:18px;flex-wrap:wrap}.reassurance-banner .btn{margin-left:0}.business-grid{grid-template-columns:1fr;gap:35px}.business-form-card{max-width:580px;width:100%;margin:auto}.footer-top{grid-template-columns:2fr 1fr 1fr}}
+@media(max-width:600px){.container{width:min(100% - 30px,1190px)}.announcement{font-size:11px;gap:5px}.announcement a{display:none}.brand{gap:8px;min-width:0}.brand-icon{width:40px;height:40px;padding:5px}.brand-wordmark strong{font-size:15px}.brand-wordmark small{font-size:7px;letter-spacing:.09em}.section-pad{padding:57px 0}.hero-grid{padding:42px 0 15px}.hero-content h1{font-size:clamp(2.65rem,12vw,4.1rem);line-height:1.08;margin-bottom:17px}.hero-subtitle{font-size:15px;line-height:1.7}.eyebrow{font-size:10px;margin-bottom:17px}.hero-actions{gap:9px;margin-top:24px}.hero-actions .btn{width:100%}.hero-trust{margin-top:24px}.hero-art{height:340px;margin-top:12px}.community-illustration{height:330px;width:auto}.art-note{padding:8px;gap:6px}.art-note-top{right:2px;top:12px}.art-note-bottom{left:0;bottom:0}.art-note strong{font-size:10px}.art-note small{font-size:9px}.art-note-icon{width:28px;height:28px;font-size:17px}.search-shell{padding:23px 17px;border-radius:17px}.section-top{flex-direction:column;gap:7px;margin-bottom:22px}.section-top h2{font-size:1.85rem}.search-pill{margin-top:0}.search-form{grid-template-columns:1fr;gap:11px}.find-button{grid-column:auto}.search-lower{flex-wrap:wrap;gap:7px}.search-results{padding:19px 14px}.results-heading h3{font-size:22px}.results-grid{grid-template-columns:1fr}.results-action .btn{width:100%;text-align:center}.section-heading-row{display:block}.plain-link{display:inline-block;margin-top:20px}.category-grid{grid-template-columns:repeat(2,1fr);gap:9px}.category-card{min-height:168px;padding:16px;gap:11px}.category-card strong{font-size:13px}.category-card small{font-size:10px}.category-card .cat-icon{width:41px;height:41px;font-size:22px}.reassurance-banner{padding:21px;gap:14px}.reassurance-icon{width:45px;height:45px;font-size:24px}.reassurance-banner h2{font-size:21px}.reassurance-banner .btn{width:100%}.resources-grid{grid-template-columns:1fr;gap:11px}.resource-card{padding:22px}.resource-card p{min-height:0}.how-inner{grid-template-columns:1fr;gap:35px}.how-steps{padding-left:22px}.business-form-card{padding:22px 18px}.footer-top{grid-template-columns:1fr 1fr;gap:23px}.footer-brand{grid-column:1/-1}.footer-bottom{flex-direction:column;gap:12px}.floating-tools{right:8px;bottom:8px}}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+/* Version 2: source-aware local provider results */
+.search-form{grid-template-columns:minmax(160px,1.4fr) minmax(120px,1fr) minmax(110px,.8fr) minmax(110px,.75fr)}
+.search-form .find-button{grid-column:1/-1;justify-self:stretch}
+.field-radius{min-width:0}
+.provider-section{margin:0 0 24px;padding:0 0 22px;border-bottom:1px solid #dce8e4}
+.providers-heading{margin:18px 0 15px}
+.providers-heading h4{font-size:1.1rem;color:#163d51;margin:0 0 4px}
+.providers-heading p{font-size:12px;line-height:1.55;margin:3px 0 0}
+.provider-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.provider-card{background:#fff;border:1px solid #dce6e5;border-radius:13px;padding:18px;display:flex;flex-direction:column;gap:8px;box-shadow:0 5px 15px #11374a0b}
+.provider-card strong{font-size:16px;line-height:1.3;color:#183e50}
+.provider-meta{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
+.source-badge{font-size:10px;font-weight:850;color:#246a6c;background:#dff1ec;padding:4px 8px;border-radius:999px}
+.provider-type{font-size:11px;font-weight:700;color:#566d76}
+.provider-address{color:#4e6771;font-size:13px;margin:0}
+.provider-distance{font-size:12px;font-weight:800;color:#245e73}
+.provider-links{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:#186a79;font-weight:800;margin-top:auto}
+.provider-links a{text-decoration:underline;text-underline-offset:2px}
+.provider-disclosure{font-size:11px;color:#667983;line-height:1.4;margin:0}
+.more-button{display:flex;margin:16px auto 0}
+.result-item{min-width:0}
+@media(max-width:850px){.search-form{grid-template-columns:repeat(2,minmax(0,1fr))}.search-form .find-button{grid-column:1/-1}}
+@media(max-width:600px){.search-form{grid-template-columns:1fr}.provider-grid{grid-template-columns:1fr}.search-form .find-button{grid-column:auto}.provider-card{padding:15px}}
+
+.import-stats{font-size:12px;line-height:1.5;margin:10px 0 0;color:#526d76;font-weight:600}
+
+
+/* Medicare Guide Version 3 — accessible, independently sourced and non-commercial */
+.medicare-section{padding:78px 0 96px;background:linear-gradient(180deg,#e9f5ef 0%,#f4f8f5 57%,#f8f7f1 100%)}
+.medicare-kicker{display:inline-flex;align-items:center;gap:8px;color:#21686a;font-size:.78rem;letter-spacing:.09em;font-weight:850;text-transform:uppercase}
+.medicare-intro{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(250px,.85fr);gap:26px;align-items:center;margin-bottom:26px}
+.medicare-intro h2{margin:12px 0 13px;max-width:730px;font-size:clamp(2.15rem,4vw,3.75rem);line-height:1.12;color:var(--navy)}
+.medicare-intro h2 span{color:#287c7b}.medicare-intro p{max-width:670px;margin:0;font-size:1.025rem}
+.medicare-calendar{border:1px solid #bddbd4;background:#fff;box-shadow:0 10px 32px #143c4d0f;border-radius:20px;padding:23px}
+.medicare-calendar strong{display:block;font-size:1.08rem;margin:9px 0 6px;color:var(--navy)}
+.medicare-calendar small{font-size:.79rem;display:block;line-height:1.6;color:#526b75}
+.medicare-calendar .calendar-icon{display:inline-grid;place-items:center;border-radius:11px;background:#e4f2eb;width:42px;height:42px;font-size:1.5rem;color:#1c646a}
+.medicare-tag{display:inline-flex;border-radius:999px;background:#fff0d3;color:#825419;font-weight:800;font-size:.75rem;padding:6px 11px}
+.medicare-panel{background:#fff;border:1px solid #d3e5dc;box-shadow:0 16px 40px #113c4b10;border-radius:23px;padding:clamp(20px,3.5vw,36px);margin-top:24px}
+.medicare-section .medicare-panel h3{font-size:1.42rem;color:var(--navy);margin-bottom:7px}
+.medicare-lede{font-size:.9rem;line-height:1.6;margin-bottom:19px}
+.medicare-steps{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:19px}
+.medicare-steps span{font-size:.76rem;font-weight:800;border-radius:100px;background:#eaf4f0;color:#315e64;padding:7px 12px}
+.medicare-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;align-items:end}
+.medicare-field{display:flex;flex-direction:column;gap:7px}.medicare-field label{font-size:.85rem;font-weight:800;color:#243f4d}
+.medicare-field select,.medicare-field input,.medicare-number{min-width:0;width:100%;height:48px;padding:10px 12px;border-radius:9px;border:1px solid #b9cfca;background:#fff;color:#1c394a;font-size:1rem}
+.medicare-fields .medicare-field:nth-child(4){grid-column:1/-1}
+.medicare-actions{display:flex;align-items:center;gap:11px;flex-wrap:wrap;margin-top:18px}
+.medicare-button{display:inline-flex;justify-content:center;align-items:center;border:0;border-radius:10px;min-height:49px;padding:12px 19px;font-weight:800;font-size:.94rem;background:var(--navy);color:#fff;cursor:pointer;text-decoration:none}
+.medicare-button:hover{background:#245b71}.medicare-button.ghost{border:1px solid #bbd5cb;background:#f6fbf7;color:var(--navy)}.medicare-button.ghost:hover{background:#e8f4ee}
+.medicare-note{font-size:.79rem;color:#526e75;margin:14px 0 0;line-height:1.6}
+.medicare-message{border-left:4px solid #b17b2f;padding:10px 14px;background:#fff3de;color:#634c2e;border-radius:9px;margin-top:16px;font-weight:700;font-size:.91rem}
+.medicare-guide{background:#f1f9f5;border:1px solid #bfddd2;border-radius:16px;margin-top:20px;padding:23px}
+.medicare-guide h4{font-size:1.19rem;margin:0 0 10px;color:#123b4f}
+.medicare-guide p{margin:0 0 10px;font-size:.95rem}
+.medicare-guide ul{margin:9px 0 14px;padding-left:23px;color:#294e5d;font-size:.92rem}
+.medicare-guide li{margin:5px 0}
+.medicare-guide-links{display:flex;flex-wrap:wrap;gap:10px}
+.medicare-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:19px 0 11px}
+.medicare-card{border:1px solid #d7e4df;background:#fff;border-radius:17px;padding:23px;display:flex;flex-direction:column;min-width:0}
+.medicare-card .medicare-card-label{font-size:.7rem;font-weight:900;color:#287b77;letter-spacing:.07em;text-transform:uppercase}
+.medicare-card h4{font-size:1.23rem;color:var(--navy);margin:13px 0 10px}
+.medicare-card p{font-size:.88rem;line-height:1.65;margin:0 0 12px}
+.medicare-card ul{padding-left:19px;margin:0;color:#3d5b63;font-size:.88rem;line-height:1.6;flex:1}
+.medicare-card li{margin-bottom:8px}
+.medicare-card .mini-link{margin-top:20px;font-size:.84rem;font-weight:850;text-decoration:underline;color:#236b72}
+.medicare-scroll{overflow-x:auto;border:1px solid #d5e4dd;border-radius:13px;margin-top:16px}
+.medicare-compare-table{border-collapse:collapse;width:100%;min-width:650px;background:#fff;font-size:.9rem}
+.medicare-compare-table th,.medicare-compare-table td{padding:14px 16px;border-bottom:1px solid #e1ebe7;text-align:left;vertical-align:top}
+.medicare-compare-table th{background:#e9f3ee;color:#24485a;font-weight:850}
+.medicare-compare-table td:first-child{font-weight:800;color:#173e52;min-width:150px}
+.medicare-compare-table tr:last-child td{border-bottom:0}
+.medicare-cost-head{display:flex;justify-content:space-between;gap:16px;align-items:start;flex-wrap:wrap}
+.medicare-worksheet{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:15px}
+.medicare-worksheet .estimate-card{padding:20px;background:#f7fbf8;border:1px solid #d4e6dd;border-radius:15px;min-width:0}
+.medicare-worksheet h4{font-size:1.08rem;color:var(--navy);margin:0 0 13px}
+.medicare-estimate-row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 11px}
+.medicare-estimate-row label{font-size:.83rem;font-weight:650;color:#355665;flex:1;line-height:1.4}
+.medicare-estimate-row input{width:102px;height:40px;border:1px solid #b7d0c9;border-radius:8px;text-align:right;padding:6px 9px;font-size:1rem;background:#fff;color:#173e4b}
+.medicare-result{border-top:1px solid #cbdfd4;margin-top:13px;padding-top:15px;display:flex;justify-content:space-between;gap:8px;align-items:center}
+.medicare-result strong{font-size:1.27rem;color:#164e5b}.medicare-result span{font-size:.82rem;font-weight:750;color:#345a60}
+.medicare-help-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:19px}
+.medicare-help-item{border:1px solid #d6e6df;border-radius:15px;background:#fff;padding:19px}
+.medicare-help-item h4{color:var(--navy);font-size:1.08rem;margin:0 0 6px}
+.medicare-help-item p{font-size:.85rem;line-height:1.55;margin:0 0 13px}
+.medicare-help-item a{font-weight:800;color:#1d6570;text-decoration:underline;font-size:.86rem}
+.medicare-checklist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 22px;margin:13px 0}
+.medicare-checklist label{font-size:.9rem;color:#325460;display:flex;align-items:start;gap:10px;padding:11px 12px;border-radius:10px;background:#f5faf6;cursor:pointer}
+.medicare-checklist input{width:19px;height:19px;accent-color:#217678;flex:none;margin-top:2px}
+.medicare-progress{font-weight:800;color:#285d61;font-size:.85rem}
+.medicare-faq{margin-top:15px}.medicare-faq details{padding:16px 2px;border-bottom:1px solid #deebe4}.medicare-faq summary{cursor:pointer;color:#244b5b;font-weight:780;list-style-position:outside;padding-left:4px;font-size:.97rem}.medicare-faq p{margin:9px 0 0;font-size:.88rem;line-height:1.7}
+.medicare-legal{font-size:.8rem;line-height:1.7;color:#5b7279;margin:25px 0 0}
+.medicare-section a:not(.medicare-button):focus-visible,.medicare-section summary:focus-visible{outline:3px solid #bf872f;outline-offset:3px}
+@media(max-width:1050px){.medicare-intro{grid-template-columns:1fr}.medicare-cards{grid-template-columns:1fr 1fr}.medicare-cards .medicare-card:last-child{grid-column:1/-1}}
+@media(max-width:720px){.medicare-section{padding:52px 0 65px}.medicare-fields,.medicare-worksheet,.medicare-help-grid,.medicare-checklist{grid-template-columns:1fr}.medicare-fields .medicare-field:nth-child(4){grid-column:auto}.medicare-cards{grid-template-columns:1fr}.medicare-cards .medicare-card:last-child{grid-column:auto}.medicare-intro h2{font-size:2.2rem}.medicare-button{width:100%}.medicare-actions .medicare-button{width:100%}.medicare-card{padding:20px}.medicare-panel{margin-top:16px}.medicare-estimate-row input{width:100px}}
+@media print{.site-header,.announcement,.hero,.search-section,.category-section,.callout-section,.resources-section,.how-section,.business-section,.footer,.medicare-actions,.medicare-button{display:none!important}.medicare-section{background:#fff;padding:0}.medicare-panel{box-shadow:none}}
+
+
+/* Version 4: Medigap, dual eligibility and complete-insurer discovery */
+.medicare-all-insurers{border:2px solid #bc9a58;border-radius:22px;padding:clamp(20px,3vw,34px);background:linear-gradient(128deg,#f7f9fa,#eef5f3);margin:0 0 24px;color:#15384b;box-shadow:0 10px 28px rgba(17,46,56,.08)}
+.medicare-all-insurers-head{display:flex;align-items:center;gap:20px;justify-content:space-between}
+.medicare-all-insurers h3{font-size:clamp(1.4rem,2.9vw,2.1rem);margin:10px 0 8px;color:#163d50;line-height:1.2}
+.medicare-all-insurers p{margin:0;line-height:1.6}
+.medicare-all-icon{display:grid;place-items:center;width:68px;min-width:68px;height:68px;background:#dcefe5;border-radius:50%;font-size:36px;color:#21583a}
+.medicare-all-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:19px 0 13px}
+.medicare-all-link{display:flex;flex-direction:column;gap:7px;justify-content:space-between;padding:17px 16px;border:1px solid #bfced4;border-radius:14px;color:#153b4e;background:white;text-decoration:none;min-height:120px}
+.medicare-all-link strong{font-size:1rem;line-height:1.25;color:#173c4e}
+.medicare-all-link span{font-size:.85rem;color:#246c75}
+.medicare-all-link:focus-visible,.medicare-all-link:hover{outline:2px solid #bd9950;outline-offset:2px}
+.medicare-detail-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin:24px 0 18px}
+.medicare-detail-card{padding:22px;border:1px solid #c5d7db;border-radius:15px;background:#f6faf9;color:#173746}
+.medicare-detail-card h4{margin:0 0 9px;color:#143f51;font-size:1.12rem}
+.medicare-detail-card p{margin:0;line-height:1.65;font-size:.95rem}
+.medicare-programs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:20px 0}
+.medicare-programs>div{background:#f0f6f7;padding:16px;border-radius:12px;display:flex;gap:12px;line-height:1.45}
+.medicare-programs strong{color:#18566a;min-width:48px;font-size:1.05rem}
+.medicare-programs span{font-size:.93rem}
+@media(max-width:720px){.medicare-all-links,.medicare-detail-grid,.medicare-programs{grid-template-columns:1fr}.medicare-all-icon{width:50px;height:50px;min-width:50px;font-size:27px}.medicare-all-insurers{padding:20px}.medicare-all-link{min-height:0}}
+
+/* Version 5: senior-friendly palette, readability and touch-accessibility refresh.
+   Designed to preserve the existing national directory, Medicare/Medigap/D-SNP
+   information, state + ZIP search, and business-interest features. */
+:root {
+  --navy:#1F3A5F;
+  --deep:#162C48;
+  --teal:#2E8B8B;
+  --teal-dark:#176A6E; /* darker variant for accessible white-on-teal buttons */
+  --sage:#EAF4F0;
+  --sand:#F8F4EC;
+  --gold:#D4A64A;
+  --paper:#F8F4EC;
+  --ink:#2F2F2F;
+  --muted:#46535D;
+  --border:#DCD6C9;
+  --shadow:0 14px 38px rgba(31,58,95,.10);
+}
+html { scroll-padding-top:20px; }
+body {background:var(--paper);color:var(--ink);font-size:18px;line-height:1.65;}
+body p { color:var(--muted); }
+h1,h2,h3,h4 { color:var(--navy); }
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible {outline:3px solid #a47120;outline-offset:3px;}
+/* Header: dark, uncluttered navigation with a warmer gold call-to-action */
+.announcement {background:#12263F;color:#F8F4EC;font-size:14px;}
+.announcement a {color:#F7D89B;}
+.site-header {background:var(--navy);box-shadow:0 4px 16px rgba(22,44,72,.16);}
+.brand {color:#fff;}
+.brand-icon {background:#315579;border:1px solid rgba(212,166,74,.75);}
+.brand-wordmark small {color:#FFF1D4;font-size:10px;letter-spacing:.10em;}
+.nav-links {color:#fff;gap:17px;font-size:14px;}
+.nav-links a {color:#fff;}
+.nav-links > a:not(.nav-cta):hover {color:#F2D6A5;text-decoration:underline;text-underline-offset:5px;}
+.nav-cta {background:var(--gold);color:#1E2C3B!important;border-radius:11px;padding:14px 18px;}
+.nav-cta:hover {background:#ECC579;}
+/* Hero: warm ivory and a quiet teal tint, rather than large cool-gray regions */
+.hero {background:linear-gradient(113deg,#F8F4EC 0%,#FCFAF5 47%,#E7F2EE 100%);}
+.hero-grid {min-height:610px;}
+.hero-content h1 span {color:var(--teal-dark);}
+.hero-subtitle {font-size:clamp(18px,1.6vw,21px);line-height:1.7;color:#354755;}
+.eyebrow {color:var(--navy);background:#F5E8CA;border:1px solid #E6D0A0;font-size:13px;}
+.eyebrow-symbol {color:#8D631C;}
+.section-label {color:var(--teal-dark);font-size:13px;}
+.trust-icon {background:var(--gold);}
+.hero-trust p {font-size:15px;color:#374B56;}
+.art-note {border-color:#E7DABC;}
+.art-note strong {font-size:14px;}
+.art-note small {font-size:12px;color:#4E5E65;}
+/* Larger, high-contrast actions and more generous controls */
+.btn, .medicare-button {min-height:54px;border-radius:11px;font-size:16px;line-height:1.4;}
+.btn-primary,.btn-secondary,.find-button,.business-submit,.medicare-button:not(.ghost) {background:var(--teal-dark);color:#fff;}
+.btn-primary:hover,.btn-secondary:hover,.find-button:hover,.business-submit:hover,.medicare-button:not(.ghost):hover {background:#125559;color:#fff;}
+.btn-quiet,.btn-white {background:#fff;color:var(--navy);border:2px solid #D4A64A;}
+.medicare-button.ghost {background:#FFF9ED;border:2px solid var(--gold);color:var(--navy);}
+.btn-link,.text-button,.plain-link,.resource-link,.resource-card a {color:#155E65;}
+.field-group label,.business-form label,.medicare-field label {font-size:15px;color:#283D4B;}
+.field-group select,.field-group input,.business-form input,.business-form select,.medicare-field select,.medicare-field input,.medicare-number {min-height:56px;height:56px;border:2px solid #9AADA8;border-radius:10px;font-size:17px;color:var(--ink);background-color:#fff;}
+.search-pill {font-size:13px;background:#F5E8CA;border-color:#E6D0A0;color:#584019;}
+.search-lower,.search-lower .text-button {font-size:15px;}
+.search-shell,.business-form-card {border-color:#DDD1BA;background:#fff;}
+.search-results {background:#F5F6EF;border-color:#D7CBAE;}
+.results-heading p,.result-item p {font-size:15px;}
+.result-item {border-color:#E0D3BB;border-top:3px solid var(--gold);}
+.result-item small {font-size:12px;color:#176A6E;}
+.result-item a {font-size:15px;}
+.results-disclaimer,.form-help {font-size:13px;}
+.close-results {min-width:48px;min-height:48px;border:1px solid var(--gold);}
+/* Cards and national resources use gold accents but retain dark legible content */
+.category-section,.callout-section {background:#F4F0E7;}
+.category-card {border-color:#DCD6C9;border-top:4px solid var(--gold);background:#fff;min-height:190px;}
+.category-card strong {font-size:17px;}
+.category-card small {font-size:14px;color:#495D65;}
+.category-card .cat-icon {background:#EAF4F0;color:#155E65;}
+.resource-card {border-color:#DCD6C9;border-top:4px solid var(--gold);}
+.resource-card p {font-size:15px;min-height:0;}
+.resource-type {font-size:12px;color:#165D65;}
+.resource-link {font-size:15px;}
+.reassurance-banner {border:2px solid #D4A64A;}
+.reassurance-banner p {color:#F5F5F2;font-size:16px;}
+.how-section {background:#EAF4F0;}
+.how-left p,.how-step p,.business-copy > p {font-size:17px;color:#344A56;}
+.business-points > div {font-size:16px;}
+.business-small {font-size:15px!important;}
+.footer {background:var(--deep);}
+.footer-brand p,.footer-nav a,.footer-bottom p {font-size:14px;color:#F1F3F2;}
+.floating-tools button {background:#fff8e9;border:2px solid var(--gold);min-width:58px;min-height:58px;color:var(--navy);font-size:22px;}
+.floating-tools span {font-size:15px;}
+/* Medicare, Medigap and dual-coverage: stronger hierarchy, ivory surfaces */
+.medicare-section {background:linear-gradient(180deg,#EAF4F0 0%,#F8F4EC 30%,#F8F4EC 100%);}
+.medicare-kicker {color:#155D63;font-size:13px;}
+.medicare-intro h2 span {color:var(--teal-dark);}
+.medicare-intro p {font-size:18px;}
+.medicare-calendar {border:2px solid #D4A64A;background:#FFFEFB;}
+.medicare-calendar small {font-size:14px;color:#3D4F57;}
+.medicare-tag {background:#F5E4BE;color:#654814;font-size:13px;}
+.medicare-panel {border:1px solid #D9D2C3;background:#fff;}
+.medicare-lede,.medicare-note,.medicare-message,.medicare-guide p,.medicare-guide ul {font-size:16px;}
+.medicare-steps span {font-size:14px;background:#F8F0E0;color:#1F3A5F;border:1px solid #ECD9B4;}
+.medicare-guide {background:#F0F7F3;border-color:#C8DBD1;}
+.medicare-card {border-color:#DED1B9;border-top:4px solid var(--gold);}
+.medicare-card .medicare-card-label {color:#155F66;font-size:13px;}
+.medicare-card p,.medicare-card ul,.medicare-help-item p {font-size:16px;}
+.medicare-card .mini-link,.medicare-help-item a {font-size:15px;color:#155D63;}
+.medicare-compare-table {font-size:16px;}
+.medicare-compare-table th {background:#F1E8D8;color:var(--navy);}
+.medicare-worksheet .estimate-card {background:#FCFAF5;border-color:#DAD1BE;}
+.medicare-estimate-row label {font-size:15px;color:#354A55;}
+.medicare-estimate-row input {height:50px;min-height:50px;font-size:17px;}
+.medicare-result span,.medicare-progress {font-size:15px;}
+.medicare-help-item {border-color:#DAD1BE;border-top:3px solid var(--gold);}
+.medicare-checklist label {font-size:16px;background:#FAF7EE;}
+.medicare-checklist input {width:23px;height:23px;accent-color:var(--teal-dark);}
+.medicare-faq summary {font-size:17px;color:var(--navy);}
+.medicare-faq p,.medicare-legal {font-size:15px;}
+.medicare-all-insurers {border:2px solid var(--gold);background:linear-gradient(120deg,#FFFCF6,#EDF5F1);color:var(--ink);}
+.medicare-all-insurers p {color:#46535D;font-size:17px;}
+.medicare-all-link {border-color:#D5C7A9;border-top:4px solid var(--gold);}
+.medicare-all-link strong {font-size:17px;}
+.medicare-all-link span {font-size:15px;color:#165C64;}
+.medicare-detail-card {background:#FCFAF5;border-color:#D9D0BF;}
+.medicare-detail-card p,.medicare-programs span {font-size:16px;}
+.medicare-programs > div {background:#F5F0E5;}
+/* Responsive high-contrast menu and larger mobile text */
+@media (max-width:850px) {
+ .mobile-menu {background:#FFF8E9;border:2px solid var(--gold);min-height:48px;min-width:50px;}
+ .mobile-menu span {background:var(--navy);}
+ .nav-links {background:var(--navy);border-top:2px solid var(--gold);box-shadow:0 14px 25px #12253c40;}
+ .nav-links a {color:#fff;font-size:17px;padding:12px;}
+ .nav-links .nav-cta {color:#14283A;}
+}
+@media (max-width:600px) {
+ body {font-size:17px;}
+ .announcement {font-size:12px;}
+ .brand-wordmark strong {font-size:16px;}
+ .brand-wordmark small {font-size:8px;}
+ .hero-content h1 {font-size:clamp(2.4rem,11vw,3.9rem);}
+ .hero-subtitle {font-size:18px;}
+ .eyebrow {font-size:12px;}
+ .hero-art {margin-top:8px;}
+ .art-note strong {font-size:12px;}
+ .art-note small {font-size:11px;}
+ .search-shell,.medicare-panel {padding:22px 18px;}
+ .search-results {padding:18px;}
+ .category-card strong {font-size:17px;}
+ .medicare-intro h2 {font-size:2.2rem;}
+ .medicare-all-insurers p {font-size:16px;}
+ .footer-nav a {font-size:15px;}
+}
+@media (prefers-reduced-motion:reduce) {
+ html {scroll-behavior:auto;}
+ .btn,.category-card,.resource-card {transition:none;}
+ .btn:hover,.category-card:hover,.resource-card:hover {transform:none;}
+}
+@media print {body {background:#fff;color:#000;}}
+
+</style>
+
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
-<div class="announcement"><span class="ann-dot"></span><span>Now building a national resource hub for all 50 states + Washington, D.C.</span><a href="#how-it-works">Learn about our launch <span aria-hidden="true">↗</span></a></div>
+<div class="announcement"><span class="ann-dot"></span><span>Find nationwide resources and CMS-listed providers by state or ZIP code</span><a href="#how-it-works">Learn about our launch <span aria-hidden="true">↗</span></a></div>
 <header class="site-header">
   <div class="container header-inner">
     <a href="#top" class="brand" aria-label="Peak Horizons home">
@@ -21,7 +304,7 @@
     </a>
     <button class="mobile-menu" id="menuButton" aria-label="Open navigation" aria-expanded="false" aria-controls="primaryNav"><span></span><span></span><span></span></button>
     <nav id="primaryNav" class="nav-links" aria-label="Primary navigation">
-      <a href="#find-help">Find services</a><a href="#categories">Explore categories</a><a href="#resources">Free resources</a><a href="#business">For providers</a>
+      <a href="#find-help">Find services</a><a href="#compare-medicare">Compare Medicare</a><a href="#categories">Explore categories</a><a href="#resources">Free resources</a><a href="#business">For providers</a>
       <a href="#find-help" class="nav-cta">Find support <span aria-hidden="true">→</span></a>
     </nav>
   </div>
@@ -33,7 +316,7 @@
      <span class="eyebrow"><span class="eyebrow-symbol">✦</span> A better way to find support</span>
      <h1>The right support.<br><span>Wherever life takes you.</span></h1>
      <p class="hero-subtitle">Explore care, accessibility, everyday assistance and benefits resources in every state. For older adults, people with disabilities and the families who support them.</p>
-     <div class="hero-actions"><a class="btn btn-primary" href="#find-help">Find services near you <span aria-hidden="true">→</span></a><a class="btn btn-quiet" href="#resources">Browse free resources <span aria-hidden="true">↗</span></a></div>
+     <div class="hero-actions"><a class="btn btn-primary" href="#find-help">Find services near you <span aria-hidden="true">→</span></a><a class="btn btn-quiet" href="#compare-medicare">Compare Medicare options <span aria-hidden="true">↗</span></a></div>
      <div class="hero-trust"><div class="trust-icon">✓</div><p><strong>Always free for individuals & families.</strong><br>Discover help without subscriptions or membership fees.</p></div>
    </div>
    <div class="hero-art" aria-label="Illustration of an inclusive community with accessible housing and supportive care" role="img">
@@ -85,21 +368,29 @@
 </section>
 <section id="find-help" class="search-section section-pad" aria-labelledby="search-heading">
  <div class="container"><div class="search-shell">
-  <div class="section-top"><div><span class="section-label">START HERE</span><h2 id="search-heading">What kind of support are you looking for?</h2><p>Choose a service and location to find reliable starting points nationwide.</p></div><span class="search-pill">No account needed</span></div>
+  <div class="section-top"><div><span class="section-label">START HERE</span><h2 id="search-heading">What kind of support are you looking for?</h2><p>Find official programs and source-listed care providers by state, ZIP code, or your current location.</p></div><span class="search-pill">No account needed</span></div>
   <form id="serviceSearch" class="search-form" novalidate>
    <div class="field-group field-service"><label for="service">I need help with</label><select id="service" required><option value="">Choose a service</option></select></div>
    <div class="field-group field-location"><label for="state">State</label><select id="state"><option value="">All states</option></select></div>
    <div class="field-group field-zip"><label for="zip">ZIP code <span>(optional)</span></label><input id="zip" inputmode="numeric" autocomplete="postal-code" maxlength="5" placeholder="e.g. 80021" pattern="[0-9]{5}"></div>
-   <button class="btn btn-primary find-button" type="submit">Find help <span aria-hidden="true">→</span></button>
+   <div class="field-group field-radius"><label for="radius">Search distance</label><select id="radius"><option value="10">10 miles</option><option value="25" selected>25 miles</option><option value="50">50 miles</option><option value="100">100 miles</option></select></div>
+   <button class="btn btn-primary find-button" id="findButton" type="submit">Find help <span aria-hidden="true">→</span></button>
   </form>
-  <div class="search-lower"><button type="button" class="text-button" id="useLocation"><span aria-hidden="true">⌖</span> Use my current location</button><span class="search-separator">•</span><span>All 50 states and Washington, D.C.</span></div>
+  <div class="search-lower"><button type="button" class="text-button" id="useLocation"><span aria-hidden="true">⌖</span> Use my location</button><span class="search-separator">•</span><span>All 50 states and Washington, D.C. · Location is optional and used only for finding nearby services.</span></div>
+  <p id="importStats" class="import-stats" role="status">Nationwide provider verification and data import are in progress.</p>
   <p id="searchError" class="form-error" role="alert" hidden></p>
  </div>
  <div class="search-results" id="results" hidden tabindex="-1" aria-live="polite">
   <div class="results-heading"><div><span class="section-label">YOUR RESOURCE GUIDE</span><h3 id="resultsTitle"></h3><p id="resultsDescription"></p></div><button type="button" class="close-results" id="closeResults" aria-label="Close results">×</button></div>
+  <div class="provider-section" id="providerSection" hidden>
+   <div class="providers-heading"><h4>Care providers in your area</h4><p id="providerStatus" role="status"></p></div>
+   <div class="provider-grid" id="providerCards"></div>
+   <button class="btn btn-secondary more-button" type="button" id="moreProviders" hidden>Show more providers</button>
+  </div>
+  <div class="providers-heading"><h4>Official resources and support programs</h4><p>These organizations serve the state you selected or provide nationwide assistance.</p></div>
   <div class="results-grid" id="resultCards"></div>
   <div class="results-action"><a id="mapSearch" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps">Look for local businesses on Google Maps <span aria-hidden="true">↗</span></a><button class="btn btn-link" id="copyZip" type="button" hidden>Copy ZIP code</button></div>
-  <p class="results-disclaimer">These are external resource-finder links, not verified local business listings in our directory. Some sites will ask you to enter your ZIP or city again. Peak Horizons does not control external results.</p>
+  <p class="results-disclaimer">Provider cards labeled “CMS-listed” come from federal source data; this does not independently confirm a current state license, availability, quality, or endorsement. Distances are estimated using facility or ZIP-area coordinates, not driving distance. Other local businesses shown on external Google Maps searches are not verified by Peak Horizons.</p>
  </div>
  </div>
 </section>
@@ -108,6 +399,198 @@
  <div id="categoryCards" class="category-grid"></div>
 </div></section>
 <section class="callout-section"><div class="container"><div class="reassurance-banner"><div class="reassurance-icon">♥</div><div><h2>Helping someone you love?</h2><p>Whether you're arranging care for a parent, exploring your own options, or helping a neighbor, you're in the right place.</p></div><a href="#resources" class="btn btn-white">Explore free resources <span aria-hidden="true">→</span></a></div></div></section>
+
+<section class="medicare-section" id="compare-medicare" aria-labelledby="medicare-title">
+  <div class="container">
+    <div class="medicare-intro">
+      <div>
+        <span class="medicare-kicker">✦ FREE, INDEPENDENT MEDICARE GUIDE</span>
+        <h2 id="medicare-title">Compare Medicare.<br><span>Without the confusion.</span></h2>
+        <p>Start with your ZIP code, learn the differences in plain English, and use a simple worksheet to compare the plans you find. No phone number, account, or sales call required.</p><p style="margin-top:14px"><a href="#medigap-help" style="text-decoration:underline;color:inherit;font-weight:650">Medigap guide ↓</a> &nbsp;·&nbsp; <a href="#medicare-medicaid" style="text-decoration:underline;color:inherit;font-weight:650">Medicare + Medicaid guide ↓</a></p>
+      </div>
+      <aside class="medicare-calendar" aria-label="Medicare enrollment information">
+        <span class="calendar-icon" aria-hidden="true">▦</span>
+        <span class="medicare-tag">2027 COVERAGE</span>
+        <strong>Annual Enrollment: Oct 15 – Dec 7, 2026</strong>
+        <small>You can generally change Medicare Advantage or Part D plans during this period for coverage beginning January 1, 2027. Other enrollment periods have different rules. Check eligibility before changing coverage.</small><small style="margin-top:9px"><strong>2027 drug-cost note:</strong> The annual out-of-pocket limit for covered Part D medications is $2,400. This does not include premiums or all health expenses. <a href="https://www.medicare.gov/health-drug-plans/part-d/basics/costs" style="text-decoration:underline;color:#1c6571" target="_blank" rel="noopener noreferrer">Official details ↗</a></small>
+      </aside>
+    </div>
+    <div class="medicare-all-insurers" aria-labelledby="all-insurers-title">
+      <div class="medicare-all-insurers-head">
+        <div><span class="medicare-kicker">ALL COMPANIES — NOT JUST ADVERTISERS</span><h3 id="all-insurers-title">See every insurer offering plans in your area.</h3><p>Medicare Advantage, Part D, D-SNP, and Medigap availability varies by ZIP code and the coverage year. We do not maintain a live insurer list or limit your choices to paid partners. Start with the official Medicare tools for the complete current local selection.</p></div>
+        <span class="medicare-all-icon" aria-hidden="true">✓</span>
+      </div>
+      <div class="medicare-all-links">
+        <a href="https://www.medicare.gov/plan-compare/" target="_blank" rel="noopener noreferrer" class="medicare-all-link"><strong>Find all local Advantage &amp; Part D plans</strong><span>Official Medicare Plan Finder ↗</span></a>
+        <a href="https://www.medicare.gov/medigap-supplemental-insurance-plans/" target="_blank" rel="noopener noreferrer" class="medicare-all-link"><strong>Find every listed Medigap insurer by ZIP</strong><span>Official Medicare Supplement finder ↗</span></a>
+        <a href="https://www.medicare.gov/health-drug-plans/health-plans/your-health-plan-options/SNP" target="_blank" rel="noopener noreferrer" class="medicare-all-link"><strong>Check dual-eligible D-SNP options</strong><span>What to look for in your county ↗</span></a>
+      </div>
+      <p class="medicare-note">The government tools ask for your ZIP again. Our website does not automatically import every plan or submit an application. Medicare.gov and insurers should confirm availability and eligibility.</p>
+    </div>
+
+    <div class="medicare-panel">
+      <div class="medicare-steps"><span>1 · Location</span><span>2 · What matters most</span><span>3 · Your comparison guide</span></div>
+      <h3>Let's make the choices easier.</h3>
+      <p class="medicare-lede">Choose a state and/or ZIP code, then tell us what is most important. We'll show you a focused checklist—not pretend to have live insurance quotes.</p>
+      <form id="medicareForm" novalidate>
+        <div class="medicare-fields">
+          <div class="medicare-field"><label for="medicareZip">Your ZIP code (optional)</label><input id="medicareZip" inputmode="numeric" autocomplete="postal-code" maxlength="5" pattern="[0-9]{5}" placeholder="e.g. 80021"></div>
+          <div class="medicare-field"><label for="medicareState">State</label><select id="medicareState"><option value="">Choose a state (optional)</option></select></div>
+          <div class="medicare-field"><label for="medicareType">What would you like to compare?</label><select id="medicareType"><option value="all">Not sure — show me everything</option><option value="original">Original Medicare (A + B)</option><option value="medigap">Medicare Supplement (Medigap)</option><option value="advantage">Medicare Advantage (Part C)</option><option value="drugs">Prescription Drug Plans (Part D)</option><option value="dual">Medicare + Medicaid (D-SNP and dual coverage)</option></select></div>
+          <div class="medicare-field"><label for="medicarePriority">What matters most to you?</label><select id="medicarePriority"><option value="balanced">Help me understand my options</option><option value="doctors">Keeping my doctors and hospitals</option><option value="medications">Covering my prescriptions</option><option value="costs">Keeping my yearly costs manageable</option><option value="travel">Care while traveling or living in two states</option><option value="extra">Dental, vision, hearing and extra benefits</option><option value="savings">Help paying Medicare costs / Part B giveback</option></select></div>
+
+          <div class="medicare-field"><label for="medicareDualStatus">Do you already have Medicaid or help paying Medicare premiums?</label><select id="medicareDualStatus"><option value="unsure">Not sure / prefer not to say</option><option value="full">Yes — full Medicaid health benefits</option><option value="partial">Yes — Medicare Savings Program (such as QMB, SLMB or QI)</option><option value="no">No</option></select></div>
+        </div>
+        <div class="medicare-actions"><button type="submit" class="medicare-button">Build my comparison guide →</button><button type="button" class="medicare-button ghost" id="medicareReuseZip">Use ZIP/state from directory search</button><button type="button" class="medicare-button ghost" id="medicareUseLocation">⌖ Use my location</button></div>
+        <p class="medicare-note">We don't request a Medicare number, list of medications, birthday or contact details. Your choices stay on this page. If you use location, your browser will request permission and an external service may help identify your state or ZIP.</p>
+        <p id="medicareError" class="medicare-message" role="alert" hidden></p>
+      </form>
+      <div id="medicareGuide" class="medicare-guide" hidden tabindex="-1" aria-live="polite">
+        <h4 id="medicareGuideTitle">Your comparison checklist</h4><p id="medicareGuideIntro"></p>
+        <ul id="medicareGuideList"></ul>
+        <div class="medicare-guide-links"><a class="medicare-button" target="_blank" rel="noopener noreferrer" href="https://www.medicare.gov/plan-compare/">See actual plans on Medicare.gov ↗</a><a class="medicare-button ghost" target="_blank" rel="noopener noreferrer" href="https://www.shiphelp.org/">Free local SHIP counseling ↗</a></div>
+        <p class="medicare-note">You'll enter your ZIP and medications on Medicare.gov to see official, up-to-date plans and estimated costs. This guide does not select or enroll you in a plan.</p>
+      </div>
+    </div>
+
+    <div class="medicare-panel" aria-labelledby="medicare-choices-title">
+      <span class="medicare-kicker">WHAT ARE MY OPTIONS?</span>
+      <h3 id="medicare-choices-title">Understand the main coverage paths.</h3>
+      <p class="medicare-lede">These choices are different—not competing versions of the same coverage. You generally cannot use Medigap with Medicare Advantage.</p>
+      <div class="medicare-cards">
+        <article class="medicare-card"><span class="medicare-card-label">Choice 1</span><h4>Original Medicare (A + B)</h4><p>Medicare's hospital and medical coverage, administered by the federal program.</p><ul><li>See Medicare-accepting doctors throughout the U.S.</li><li>Usually add a separate Part D plan for prescriptions.</li><li>Consider Medigap to help pay certain out-of-pocket costs.</li><li>Without supplemental protection, Original Medicare has no annual limit on what you pay out of pocket for Part A and Part B covered services.</li></ul><a class="mini-link" href="https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options" target="_blank" rel="noopener noreferrer">Official coverage details ↗</a></article>
+        <article class="medicare-card"><span class="medicare-card-label">Choice 2</span><h4>Medicare Advantage (Part C)</h4><p>A private Medicare-approved plan that provides Part A and Part B benefits, often with Part D.</p><ul><li>Check HMO versus PPO network restrictions and referrals.</li><li>Compare monthly premiums, copays and annual out-of-pocket limits.</li><li>Dental, vision, hearing and other extras can vary or have limits.</li><li>Some plans offer a Part B premium reduction, but availability varies by ZIP and plan.</li></ul><a class="mini-link" href="https://www.medicare.gov/health-drug-plans/health-plans/your-coverage-options/compare" target="_blank" rel="noopener noreferrer">Compare plan types ↗</a></article>
+        <article class="medicare-card"><span class="medicare-card-label">Optional coverage</span><h4>Medigap + Part D</h4><p>These help fill different gaps when you choose Original Medicare.</p><ul><li><strong>Medigap</strong> helps with certain cost-sharing; when you can buy a policy and its price matter.</li><li><strong>Part D</strong> helps cover prescriptions; formularies, pharmacies and drug tiers differ.</li><li>You generally cannot combine Medigap with Medicare Advantage.</li><li>Consider enrollment timing and possible late penalties.</li></ul><a class="mini-link" href="#medigap-help">Our complete Medigap guide ↓</a></article>
+      </div>
+      <div class="medicare-scroll" role="region" tabindex="0" aria-label="Medicare coverage types comparison. Scroll horizontally if needed.">
+        <table class="medicare-compare-table"><thead><tr><th>Compare</th><th>Original Medicare (A + B)</th><th>Medicare Advantage (Part C)</th></tr></thead><tbody>
+          <tr><td>Doctors</td><td>Any participating provider that accepts Medicare.</td><td>Networks may limit nonemergency care; HMO and PPO rules differ.</td></tr>
+          <tr><td>Drug coverage</td><td>Usually a separately purchased Part D plan.</td><td>Often included, but check the exact plan formulary.</td></tr>
+          <tr><td>Annual medical spending limit</td><td>None for Original Medicare alone.</td><td>Has an annual out-of-pocket maximum for covered Part A and Part B services.</td></tr>
+          <tr><td>Dental / vision / hearing</td><td>Most routine services not covered.</td><td>Some plans offer extras with limits, networks or allowances.</td></tr>
+          <tr><td>Travel</td><td>Access to participating providers across the U.S.</td><td>Nonemergency out-of-network coverage may be limited; emergencies are different.</td></tr>
+          <tr><td>Monthly costs</td><td>Part B premium; Medigap and Part D premiums if purchased.</td><td>Generally still Part B premium, plus any plan premium; some plans reduce the Part B premium.</td></tr>
+        </tbody></table>
+      </div>
+      <p class="medicare-note">Simplified overview. Verify the Evidence of Coverage for any specific plan. Medigap rules and enrollment rights vary based on your situation and state.</p>
+    </div>
+
+    <div class="medicare-panel" aria-labelledby="medigap-deep-title" id="medigap-help">
+      <span class="medicare-kicker">MEDICARE SUPPLEMENT INSURANCE</span>
+      <h3 id="medigap-deep-title">Medigap, explained simply.</h3>
+      <p class="medicare-lede">Medigap is private supplemental insurance for people with <strong>Original Medicare (Part A and Part B)</strong>. It helps pay some costs Original Medicare leaves to you. It is not a Medicare Advantage plan, and it doesn't replace Part D.</p>
+      <div class="medicare-detail-grid">
+        <article class="medicare-detail-card"><h4>Compare plans by letter</h4><p>In most states, standardized policies are labeled <strong>A, B, C, D, F, G, K, L, M and N</strong>. A policy with the same letter generally offers the same core benefits from any company, though premiums vary. Plans C and F aren't available to people newly eligible for Medicare on or after January 1, 2020.</p></article>
+        <article class="medicare-detail-card"><h4>How enrollment works</h4><p>Your federal six-month Medigap Open Enrollment Period generally starts when you're <strong>65 or older and enrolled in Part B</strong>. Outside that window you may face medical underwriting unless another protection applies. If you're under 65, available protections depend on state law.</p></article>
+        <article class="medicare-detail-card"><h4>Know what isn't covered</h4><p>Medigap generally doesn't cover prescription drugs, routine dental, vision, hearing aids or long-term custodial care. You'll generally still pay the Part B premium, plus your Medigap premium and a separate Part D premium if you enroll in drug coverage.</p></article>
+        <article class="medicare-detail-card"><h4>Special rules by state</h4><p>Massachusetts, Minnesota and Wisconsin use different Medigap standardization. State rules can also affect enrollment rights, especially for beneficiaries under age 65.</p></article>
+      </div>
+      <div class="medicare-guide-links">
+        <a href="https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits" class="medicare-button" target="_blank" rel="noopener noreferrer">Compare Plan G, N, and all plan letters ↗</a>
+        <a href="https://www.medicare.gov/medigap-supplemental-insurance-plans/" class="medicare-button ghost" target="_blank" rel="noopener noreferrer">Find insurers selling Medigap in your ZIP ↗</a>
+      </div>
+      <p class="medicare-note"><strong>Dual coverage warning:</strong> Insurers generally can't sell you a Medigap policy if you have Medicaid. Ask SHIP about coordination of benefits and any exceptions before purchasing or dropping coverage.</p>
+    </div>
+
+    <div class="medicare-panel" aria-labelledby="dual-deep-title" id="medicare-medicaid">
+      <span class="medicare-kicker">MEDICARE + MEDICAID</span>
+      <h3 id="dual-deep-title">What does dual coverage actually mean?</h3>
+      <p class="medicare-lede">Some people qualify for <strong>both Medicare and Medicaid</strong>. Medicare generally pays first for Medicare-covered services. Medicaid may cover additional benefits or some Medicare costs, depending on your state's rules and your eligibility group.</p>
+      <div class="medicare-detail-grid">
+        <article class="medicare-detail-card"><h4>Full-benefit dual eligible</h4><p>You qualify for Medicare <strong>and full Medicaid health benefits</strong>. Medicaid may help with covered services that Medicare doesn't pay for, and Medicare cost-sharing, subject to state rules. Long-term services and supports may be available if you qualify.</p></article>
+        <article class="medicare-detail-card"><h4>Partial dual eligible</h4><p>You have Medicare and receive assistance such as a <strong>Medicare Savings Program</strong>, but may not have full Medicaid healthcare benefits. Your exact category matters when checking D-SNP eligibility.</p></article>
+        <article class="medicare-detail-card"><h4>What's a D-SNP?</h4><p>A <strong>Dual Eligible Special Needs Plan</strong> is a type of Medicare Advantage plan for people with Medicare and qualifying Medicaid coverage. It may coordinate benefits, providers and medications. Not every D-SNP accepts every category of dual eligibility or serves every county.</p></article>
+        <article class="medicare-detail-card"><h4>Check both provider networks</h4><p>Before choosing a D-SNP, verify your doctors, hospitals, prescriptions, dental benefits and whether the plan coordinates with your <strong>state Medicaid program</strong>. Integrated plans may have additional enrollment requirements.</p></article>
+      </div>
+      <div class="medicare-programs" aria-label="Common Medicare Savings Programs">
+        <div><strong>QMB</strong><span>May help pay Part A and Part B premiums and Medicare deductibles, coinsurance and copays. Providers generally cannot bill QMB members for Medicare-covered cost sharing.</span></div>
+        <div><strong>SLMB</strong><span>Helps eligible people pay the Part B premium.</span></div>
+        <div><strong>QI</strong><span>Helps eligible people pay the Part B premium, subject to program rules.</span></div>
+        <div><strong>QDWI</strong><span>Helps certain working people with disabilities pay the Part A premium.</span></div>
+      </div>
+      <p class="medicare-note"><strong>Important:</strong> A Medicare Savings Program is not necessarily the same as full Medicaid. Eligibility, benefits, cost sharing and D-SNP options vary by state and sometimes by county.</p>
+      <div class="medicare-guide-links">
+        <a href="https://www.medicare.gov/basics/costs/help/medicaid" target="_blank" rel="noopener noreferrer" class="medicare-button">How Medicare and Medicaid work together ↗</a>
+        <a href="https://www.medicare.gov/basics/costs/help/medicare-savings-programs" target="_blank" rel="noopener noreferrer" class="medicare-button ghost">QMB, SLMB, QI and QDWI rules ↗</a>
+        <a href="https://www.medicaid.gov/state-overviews/state-profiles" target="_blank" rel="noopener noreferrer" class="medicare-button ghost">Find your state Medicaid program ↗</a>
+      </div>
+    </div>
+
+    <div class="medicare-panel" aria-labelledby="choose-which-title">
+      <span class="medicare-kicker">WHICH COVERAGE FITS TOGETHER?</span>
+      <h3 id="choose-which-title">Don't confuse these three options.</h3>
+      <div class="medicare-scroll" role="region" tabindex="0" aria-label="Medicare supplement and dual coverage differences. Swipe sideways on smaller screens.">
+        <table class="medicare-compare-table"><thead><tr><th>Question</th><th>Original Medicare + Medigap</th><th>Medicare Advantage</th><th>Medicare + Medicaid / D-SNP</th></tr></thead><tbody>
+        <tr><td>What's the main coverage?</td><td>Original Medicare; Medigap is supplemental</td><td>Private Medicare-approved plan</td><td>Medicare plus state Medicaid assistance; D-SNP is an optional qualifying Advantage plan</td></tr>
+        <tr><td>Prescription drugs?</td><td>Usually separate Part D</td><td>Often included</td><td>D-SNPs include Part D; check the formulary and pharmacy</td></tr>
+        <tr><td>Who qualifies?</td><td>Medigap eligibility and timing rules</td><td>Medicare Advantage eligibility and local availability</td><td>Qualifying Medicaid and Medicare benefits; D-SNP rules vary</td></tr>
+        <tr><td>Biggest thing to check</td><td>Premium and Medigap enrollment rights</td><td>Networks and yearly total costs</td><td>Exact Medicaid category, coordination, and provider network</td></tr>
+        </tbody></table>
+      </div>
+    </div>
+
+    <div class="medicare-panel" aria-labelledby="medicare-worksheet-title">
+      <span class="medicare-kicker">COMPARE THE REAL COST</span>
+      <h3 id="medicare-worksheet-title">Your two-plan cost worksheet.</h3>
+      <p class="medicare-lede">Find two plans on Medicare.gov, then enter <strong>their actual published estimates</strong> below. We calculate an illustrative yearly total. All numbers are yours; we do not load or sell plan data.</p>
+      <div class="medicare-worksheet">
+        <div class="estimate-card" data-estimate="A"><h4>Plan A</h4>
+          <div class="medicare-estimate-row"><label for="ma-premium">Plan premium / month ($)</label><input id="ma-premium" class="medicare-number" type="number" inputmode="decimal" min="0" step="0.01" data-cost="premium" data-plan="A" placeholder="0"></div>
+          <div class="medicare-estimate-row"><label for="ma-rx">Estimated drug spending / month ($)</label><input id="ma-rx" class="medicare-number" type="number" inputmode="decimal" min="0" step="0.01" data-cost="rx" data-plan="A" placeholder="0"></div>
+          <div class="medicare-estimate-row"><label for="ma-care">Expected medical copays / year ($)</label><input id="ma-care" class="medicare-number" type="number" inputmode="decimal" min="0" step="0.01" data-cost="care" data-plan="A" placeholder="0"></div>
+          <div class="medicare-estimate-row"><label for="ma-other">Other expected costs / year ($)</label><input id="ma-other" class="medicare-number" type="number" inputmode="decimal" min="0" step="0.01" data-cost="other" data-plan="A" placeholder="0"></div>
+          <div class="medicare-result"><span>Illustrative yearly total</span><strong id="medicareTotalA">—</strong></div>
+        </div>
+        <div class="estimate-card" data-estimate="B"><h4>Plan B</h4>
+          <div class="medicare-estimate-row"><label for="mb-premium">Plan premium / month ($)</label><input id="mb-premium" class="medicare-number" type="number" inputmode="decimal" min="0" step="0.01" data-cost="premium" data-plan="B" placeholder="0"></div>
+          <div class="medicare-estimate-row"><label for="mb-rx">Estimated drug spending / month ($)</label><input id="mb-rx" class="medicare-number" type="number" inputmode="decimal" min="0" step="0.01" data-cost="rx" data-plan="B" placeholder="0"></div>
+          <div class="medicare-estimate-row"><label for="mb-care">Expected medical copays / year ($)</label><input id="mb-care" class="medicare-number" type="number" inputmode="decimal" min="0" step="0.01" data-cost="care" data-plan="B" placeholder="0"></div>
+          <div class="medicare-estimate-row"><label for="mb-other">Other expected costs / year ($)</label><input id="mb-other" class="medicare-number" type="number" inputmode="decimal" min="0" step="0.01" data-cost="other" data-plan="B" placeholder="0"></div>
+          <div class="medicare-result"><span>Illustrative yearly total</span><strong id="medicareTotalB">—</strong></div>
+        </div>
+      </div>
+      <p id="medicareCostNote" class="medicare-note" role="status">Yearly total = 12 × monthly plan premium + 12 × estimated monthly drug spending + expected yearly medical copays + other expected costs. Leave boxes blank until you have figures to compare.</p>
+      <p class="medicare-note"><strong>Important:</strong> Include expected deductibles in the costs you enter, but do not double-count them. Part B premiums, Medigap premiums, Part B premium reductions, uncovered care, and potential out-of-network expenses need separate consideration. An out-of-pocket maximum is a risk limit, not a predicted bill. Plans and cost-sharing can change each year.</p>
+      <div class="medicare-actions"><a class="medicare-button" href="https://www.medicare.gov/plan-compare/" target="_blank" rel="noopener noreferrer">Find accurate plan prices at Medicare.gov ↗</a><button class="medicare-button ghost" id="medicareClearCosts" type="button">Clear worksheet</button></div>
+    </div>
+
+    <div class="medicare-panel" aria-labelledby="medicare-check-title">
+      <span class="medicare-kicker">BEFORE YOU PICK A PLAN</span><h3 id="medicare-check-title">The six checks that matter most.</h3>
+      <div class="medicare-checklist" id="medicareChecklist">
+        <label><input type="checkbox"> My doctors, specialists and hospitals are covered.</label>
+        <label><input type="checkbox"> All my prescriptions and dosages are on the formulary.</label>
+        <label><input type="checkbox"> My preferred pharmacy is in-network or preferred.</label>
+        <label><input type="checkbox"> I've compared total yearly costs, not just premiums.</label>
+        <label><input type="checkbox"> I checked dental, vision, hearing and giveback fine print.</label>
+        <label><input type="checkbox"> I confirmed enrollment dates and existing coverage rules.</label>
+      </div>
+      <p id="medicareProgress" class="medicare-progress" role="status">0 of 6 checks completed</p>
+      <div class="medicare-faq">
+        <details><summary>Does a $0 Medicare Advantage premium mean free coverage?</summary><p>No. You generally still pay your Medicare Part B premium and could owe deductibles, copays and coinsurance. Some plans offer a reduction in the Part B premium, but it varies by location and plan.</p></details>
+        <details><summary>What is the difference between HMO and PPO?</summary><p>An HMO commonly requires in-network nonemergency care and may require referrals. A PPO generally offers more flexibility to see providers outside the network, often at a higher cost. Check each plan's own rules.</p></details>
+        <details><summary>Can I buy a Medigap policy with Medicare Advantage?</summary><p>No. Medigap helps pay costs under Original Medicare, not Medicare Advantage. Medigap enrollment protections differ from the annual Medicare Advantage and Part D enrollment period.</p></details>
+        <details><summary>What about Part B giveback plans?</summary><p>Some Medicare Advantage plans offer a Part B premium reduction. Confirm the exact amount, plan eligibility, coverage, network and total yearly costs. A giveback is not a check paid to everyone, and savings may be offset by other costs.</p></details>
+        <details><summary>Can I buy Medigap while receiving Medicaid?</summary><p>Generally, companies can't sell Medigap to a person with Medicaid. If you receive Medicaid or an MSP, check your exact coverage and ask SHIP before making a change.</p></details>
+        <details><summary>Does Medicaid automatically qualify me for every D-SNP?</summary><p>No. A plan's service area, Medicaid eligibility categories and coordination requirements affect whether it is available to you. Use the official plan finder and ask your state Medicaid agency or SHIP.</p></details>
+        <details><summary>How can I get personalized advice for free?</summary><p>Contact your state's State Health Insurance Assistance Program (SHIP). Counselors provide free, unbiased Medicare help and are not connected to an insurance plan.</p></details>
+      </div>
+    </div>
+
+    <div class="medicare-panel" aria-labelledby="medicare-aid-title">
+      <span class="medicare-kicker">SAVE MONEY & GET HELP</span><h3 id="medicare-aid-title">Official, free help when you need it.</h3>
+      <div class="medicare-help-grid">
+        <article class="medicare-help-item"><h4>Official Medicare Plan Finder</h4><p>View actual plans offered in your ZIP code, prescription estimates, costs, enrollment options and plan details.</p><a href="https://www.medicare.gov/plan-compare/" target="_blank" rel="noopener noreferrer">Compare real plans ↗</a></article>
+        <article class="medicare-help-item"><h4>Local SHIP counselors</h4><p>Free, independent assistance to review coverage and understand plan rules and eligibility.</p><a href="https://www.shiphelp.org/" target="_blank" rel="noopener noreferrer">Find free help in your state ↗</a></article>
+        <article class="medicare-help-item"><h4>Medicare Savings Programs</h4><p>State-administered programs may help eligible people with Part A and/or Part B costs.</p><a href="https://www.medicare.gov/basics/costs/help/medicare-savings-programs" target="_blank" rel="noopener noreferrer">Check cost assistance ↗</a></article>
+        <article class="medicare-help-item"><h4>Part D Extra Help</h4><p>Help for eligible people with prescription drug premiums and medication costs.</p><a href="https://www.medicare.gov/basics/costs/help/drug-costs" target="_blank" rel="noopener noreferrer">Learn about Extra Help ↗</a></article>
+        <article class="medicare-help-item"><h4>Medigap policies</h4><p>Explore supplemental policies with Original Medicare. Check whether you have guaranteed issue rights.</p><a href="https://www.medicare.gov/health-drug-plans/medigap" target="_blank" rel="noopener noreferrer">Read Medigap guidance ↗</a></article>
+        <article class="medicare-help-item"><h4>Questions about enrollment?</h4><p>Call 1-800-MEDICARE (1-800-633-4227), or check the official rules for when you may join or switch plans.</p><a href="https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan" target="_blank" rel="noopener noreferrer">Review enrollment rules ↗</a></article>
+      </div>
+      <p class="medicare-legal">Peak Horizons Senior & Disability Services is an independent informational directory, not Medicare.gov, a government agency, an insurer, or a licensed Medicare enrollment service. We do not host an exhaustive live insurer inventory, rate quotes or personalized coverage recommendations, and we do not enroll people in insurance plans. No paid listing receives preference in this educational guide. Last reviewed: November 2026.</p>
+    </div>
+  </div>
+</section>
+
 <section id="resources" class="resources-section section-pad" aria-labelledby="resources-title"><div class="container">
  <div class="section-heading centered"><span class="section-label">FREE & PUBLIC RESOURCES</span><h2 id="resources-title">A trusted place to begin.</h2><p>Go directly to established government and nonprofit resources. These independent organizations aren't affiliated with Peak Horizons.</p></div>
  <div class="resources-grid">
@@ -119,11 +602,234 @@
   <a class="resource-card" href="https://adata.org/find-your-region/" target="_blank" rel="noopener noreferrer"><span class="resource-icon sky">✓</span><span class="resource-type">NATIONAL NONPROFIT NETWORK</span><h3>ADA Information Centers</h3><p>Find regional assistance on accessibility and disability rights.</p><span class="resource-link">Find your center ↗</span></a>
  </div>
 </div></section>
-<section id="how-it-works" class="how-section section-pad"><div class="container how-inner"><div class="how-left"><span class="section-label">OUR NATIONAL MISSION</span><h2>One welcoming place.<br>Help in every state.</h2><p>We're building a straightforward resource and provider directory designed around people's needs—not confusing menus or complicated sign-ups.</p><a href="#find-help" class="btn btn-primary">Explore national resources <span aria-hidden="true">→</span></a></div><div class="how-steps"><div class="how-step"><span>01</span><div><h3>Tell us what you're looking for</h3><p>Pick from useful categories like home care, accessibility, or financial support.</p></div></div><div class="how-step"><span>02</span><div><h3>Choose your location</h3><p>Start anywhere in the United States, with state and ZIP code options.</p></div></div><div class="how-step"><span>03</span><div><h3>Connect with resources</h3><p>Use established national service finders now; direct provider listings are being developed.</p></div></div></div></div></section>
-<section id="business" class="business-section section-pad"><div class="container business-grid"><div class="business-copy"><span class="section-label">FOR BUSINESSES & ORGANIZATIONS</span><h2>Help more people discover what you do.</h2><p>We're developing a nationwide directory of senior and disability-friendly providers. Join our early interest list for information on future free basic listings and optional sponsored placements.</p><div class="business-points"><div><span class="checkmark">✓</span> Nationwide visibility as the directory grows</div><div><span class="checkmark">✓</span> Free basic listing planned</div><div><span class="checkmark">✓</span> Optional clearly labeled promotional upgrades</div></div><p class="business-small">No payment required or collected in this preview. Inclusion, pricing, and verification procedures will be announced before launch.</p></div>
- <div class="business-form-card"><div class="form-heading"><span class="form-heading-icon">↗</span><div><h3>Get listed — early interest</h3><p>Tell us about your organization.</p></div></div><form id="businessForm" class="business-form"><label for="businessName">Business / organization name *</label><input id="businessName" name="businessName" required maxlength="90" placeholder="Your organization name"><label for="businessEmail">Contact email *</label><input id="businessEmail" name="businessEmail" type="email" required maxlength="120" placeholder="you@example.com"><label for="businessCategory">Primary service *</label><select id="businessCategory" required><option value="">Select a category</option></select><label for="businessState">State *</label><select id="businessState" required><option value="">Select your state</option></select><button class="btn btn-primary business-submit" type="submit">Prepare email to join <span aria-hidden="true">→</span></button><p class="form-help">This opens a draft in your email app. Your request is not sent until you send the email.</p><p class="business-status" id="businessStatus" role="status"></p></form></div>
+<section id="how-it-works" class="how-section section-pad"><div class="container how-inner"><div class="how-left"><span class="section-label">OUR NATIONAL MISSION</span><h2>One welcoming place.<br>Help in every state.</h2><p>We're building a straightforward resource and provider directory designed around people's needs—not confusing menus or complicated sign-ups.</p><a href="#find-help" class="btn btn-primary">Explore national resources <span aria-hidden="true">→</span></a></div><div class="how-steps"><div class="how-step"><span>01</span><div><h3>Tell us what you're looking for</h3><p>Pick from useful categories like home care, accessibility, or financial support.</p></div></div><div class="how-step"><span>02</span><div><h3>Choose your location</h3><p>Start anywhere in the United States, with state and ZIP code options.</p></div></div><div class="how-step"><span>03</span><div><h3>Connect with resources</h3><p>Use established national service finders now; CMS-listed provider matches are shown when source data is available; verification is ongoing.</p></div></div></div></div></section>
+<section id="business" class="business-section section-pad"><div class="container business-grid"><div class="business-copy"><span class="section-label">FOR BUSINESSES & ORGANIZATIONS</span><h2>Help more people discover what you do.</h2><p>We're developing a nationwide directory of senior and disability-friendly providers. Join our early interest list for information on future free basic listings and optional sponsored placements.</p><div class="business-points"><div><span class="checkmark">✓</span> Nationwide visibility as the directory grows</div><div><span class="checkmark">✓</span> Free basic listing planned</div><div><span class="checkmark">✓</span> Optional clearly labeled promotional upgrades</div></div><p class="business-small">No payment is required for consideration. Listings from CMS are not automatically independently verified; official-source status and claimed/verified status will be shown separately.</p></div>
+ <div class="business-form-card"><div class="form-heading"><span class="form-heading-icon">↗</span><div><h3>Get listed — request verification</h3><p>Tell us about your organization.</p></div></div><form id="businessForm" class="business-form"><label for="businessName">Business / organization name *</label><input id="businessName" name="businessName" required maxlength="90" placeholder="Your organization name"><label for="businessEmail">Contact email *</label><input id="businessEmail" name="businessEmail" type="email" required maxlength="120" placeholder="you@example.com"><label for="businessCategory">Primary service *</label><select id="businessCategory" required><option value="">Select a category</option></select><label for="businessState">State *</label><select id="businessState" required><option value="">Select your state</option></select><button class="btn btn-primary business-submit" type="submit">Prepare email to join <span aria-hidden="true">→</span></button><p class="form-help">This opens a draft in your email app. Your request is not sent until you send the email.</p><p class="business-status" id="businessStatus" role="status"></p></form></div>
  </div></section>
 </main>
-<footer class="footer"><div class="container"><div class="footer-top"><div class="footer-brand"><a href="#top" class="brand footer-logo"><span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="M4 33.5 16.5 17l7.5 10 7.1-10L44 34" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 36h30" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="35" cy="10" r="4" fill="#ecc77a"/></svg></span><span class="brand-wordmark"><strong>PEAK HORIZONS</strong><small>SENIOR & DISABILITY SERVICES</small></span></a><p>Making helpful resources easier to discover, wherever you call home.</p></div><div class="footer-nav"><strong>Explore</strong><a href="#find-help">Find services</a><a href="#categories">Service categories</a><a href="#resources">Free resources</a></div><div class="footer-nav"><strong>Work with us</strong><a href="#business">Business listings</a><a href="mailto:info@peakhorizonventures.llc">Contact us</a></div></div><div class="footer-bottom"><p>© <span id="year">2026</span> Peak Horizons Senior & Disability Services. A developing Peak Horizon Ventures LLC project.</p><p>Independent directory. Not a government agency, health care provider, or emergency service. In an emergency, call 911.</p></div></div></footer>
+<footer class="footer"><div class="container"><div class="footer-top"><div class="footer-brand"><a href="#top" class="brand footer-logo"><span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="M4 33.5 16.5 17l7.5 10 7.1-10L44 34" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 36h30" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="35" cy="10" r="4" fill="#ecc77a"/></svg></span><span class="brand-wordmark"><strong>PEAK HORIZONS</strong><small>SENIOR & DISABILITY SERVICES</small></span></a><p>Making helpful resources easier to discover, wherever you call home.</p></div><div class="footer-nav"><strong>Explore</strong><a href="#find-help">Find services</a><a href="#compare-medicare">Compare Medicare</a><a href="#categories">Service categories</a><a href="#resources">Free resources</a></div><div class="footer-nav"><strong>Work with us</strong><a href="#business">Business listings</a><a href="mailto:info@peakhorizonventures.llc">Contact us</a></div></div><div class="footer-bottom"><p>© <span id="year">2026</span> Peak Horizons Senior & Disability Services. A developing Peak Horizon Ventures LLC project.</p><p>Independent directory. Not a government agency, health care provider, or emergency service. In an emergency, call 911.</p></div></div></footer>
 <div class="floating-tools" aria-label="Accessibility settings"><button type="button" id="fontToggle" aria-label="Toggle larger text" title="Larger text">A<span>+</span></button></div>
+<script>
+(function(){'use strict';
+ const states=[['AL','Alabama'],['AK','Alaska'],['AZ','Arizona'],['AR','Arkansas'],['CA','California'],['CO','Colorado'],['CT','Connecticut'],['DE','Delaware'],['DC','Washington, D.C.'],['FL','Florida'],['GA','Georgia'],['HI','Hawaii'],['ID','Idaho'],['IL','Illinois'],['IN','Indiana'],['IA','Iowa'],['KS','Kansas'],['KY','Kentucky'],['LA','Louisiana'],['ME','Maine'],['MD','Maryland'],['MA','Massachusetts'],['MI','Michigan'],['MN','Minnesota'],['MS','Mississippi'],['MO','Missouri'],['MT','Montana'],['NE','Nebraska'],['NV','Nevada'],['NH','New Hampshire'],['NJ','New Jersey'],['NM','New Mexico'],['NY','New York'],['NC','North Carolina'],['ND','North Dakota'],['OH','Ohio'],['OK','Oklahoma'],['OR','Oregon'],['PA','Pennsylvania'],['RI','Rhode Island'],['SC','South Carolina'],['SD','South Dakota'],['TN','Tennessee'],['TX','Texas'],['UT','Utah'],['VT','Vermont'],['VA','Virginia'],['WA','Washington'],['WV','West Virginia'],['WI','Wisconsin'],['WY','Wyoming']];
+ const resourceData={
+ elder:{title:'Eldercare Locator',type:'FEDERAL AGING RESOURCE',description:'Search local services for older adults and caregivers. Enter your city or ZIP code on their site.',url:'https://eldercare.acl.gov/home'},
+ medicare:{title:'Medicare Care Compare',type:'OFFICIAL MEDICARE SITE',description:'Find and compare Medicare-certified providers and types of care in your area.',url:'https://www.medicare.gov/care-compare/'},
+ planfinder:{title:'Medicare Plan Finder',type:'OFFICIAL MEDICARE SITE',description:'Compare real Medicare health and drug plans by ZIP code with current premiums, coverage and prescriptions.',url:'https://www.medicare.gov/plan-compare/'},
+ ship:{title:'Free Medicare Counseling (SHIP)',type:'UNBIASED COUNSELING RESOURCE',description:'Find free, confidential one-on-one Medicare assistance in your state.',url:'https://www.shiphelp.org/'},
+ community:{title:'211 Community Services',type:'COMMUNITY REFERRAL NETWORK',description:'Locate nearby programs for meals, housing, transportation, utilities and basic needs.',url:'https://211.org/about-us/your-local-211'},
+ disability:{title:'USA.gov Disability Services',type:'GOVERNMENT RESOURCE',description:'Explore disability services, benefit programs and rights information.',url:'https://www.usa.gov/disability-services'},
+ benefits:{title:'USA.gov Government Benefits',type:'GOVERNMENT RESOURCE',description:'Learn about programs for health care, food, housing and essential expenses.',url:'https://www.usa.gov/benefits/'},
+ ada:{title:'ADA National Network',type:'ACCESSIBILITY RESOURCE',description:'Find your regional ADA Center for information about access and disability rights.',url:'https://adata.org/find-your-region/'},
+ acl:{title:'ACL Help & Support',type:'FEDERAL COMMUNITY LIVING RESOURCE',description:'Learn about caregiving and community support options.',url:'https://acl.gov/help'}
+ };
+ const categories=[
+  {id:'home-care',title:'In-Home Care',description:'Care at home, aides & nursing',icon:'⌂',maps:'home care agencies',resources:['elder','medicare','community']},
+  {id:'senior-living',title:'Senior Living & Housing',description:'Assisted living & housing',icon:'⌁',maps:'senior living assisted living',resources:['medicare','elder','community']},
+  {id:'disability',title:'Disability Support',description:'Local services & advocacy',icon:'♿',maps:'disability support services',resources:['disability','ada','community']},
+  {id:'mobility',title:'Mobility Equipment',description:'Wheelchairs, walkers & more',icon:'◉',maps:'mobility medical equipment suppliers',resources:['ada','community','disability']},
+  {id:'transport',title:'Transportation',description:'Accessible rides & transit',icon:'↗',maps:'senior disability transportation services',resources:['elder','community','acl']},
+  {id:'accessible-housing',title:'Accessible Housing',description:'Housing help & accessibility',icon:'▣',maps:'accessible housing rentals',resources:['community','benefits','ada']},
+  {id:'meals',title:'Food & Meal Programs',description:'Meals & nutrition support',icon:'♨',maps:'meals on wheels food assistance',resources:['elder','community','benefits']},
+  {id:'medicare',title:'Medicare & Medicaid',description:'Compare plans, counseling & benefits',icon:'✚',maps:'medicare medicaid assistance',resources:['planfinder','ship','benefits']},
+  {id:'modifications',title:'Home Modifications',description:'Ramps, rails & safer homes',icon:'⚒',maps:'accessible home modification contractors',resources:['ada','elder','community']},
+  {id:'caregiver',title:'Caregiver Support',description:'Respite care & guidance',icon:'♥',maps:'caregiver respite care',resources:['acl','elder','community']},
+  {id:'financial',title:'Financial Assistance',description:'Benefits & everyday expenses',icon:'$',maps:'senior benefits assistance organizations',resources:['benefits','community','disability']},
+  {id:'legal',title:'Legal & Advocacy',description:'Rights & community advocates',icon:'⚖',maps:'senior disability legal aid',resources:['ada','disability','community']}
+ ];
+ // Additional CMS-backed care categories. Other categories intentionally use official program finders only.
+ categories.push(
+  {id:'home-health',title:'Medicare Home Health',description:'Medicare-listed home health agencies',icon:'✚',maps:'Medicare home health agencies',resources:['medicare','elder','community'],cms:'6jpm-sxkc',cmsType:'Home Health Agencies'},
+  {id:'nursing-homes',title:'Nursing Homes',description:'Medicare-listed skilled nursing facilities',icon:'⌂',maps:'skilled nursing facilities',resources:['medicare','elder','community'],cms:'4pq5-n9py',cmsType:'Nursing Homes & Skilled Nursing'},
+  {id:'hospice',title:'Hospice Care',description:'Medicare-listed hospice organizations',icon:'♥',maps:'hospice providers',resources:['medicare','elder','community'],cms:'yc9t-dgbk',cmsType:'Hospice Services'},
+  {id:'rehabilitation',title:'Rehabilitation Hospitals',description:'Medicare-listed inpatient rehabilitation',icon:'✚',maps:'inpatient rehabilitation hospitals',resources:['medicare','elder','community'],cms:'7t8x-u3ir',cmsType:'Inpatient Rehabilitation Facilities'}
+ );
+ const get=id=>document.getElementById(id), stateMap=Object.fromEntries(states);
+ const stateByName=Object.fromEntries(states.map(([code,name])=>[name.toLowerCase(),code]));
+ let currentLocation=null,allMatches=[],moreCount=10,querySerial=0;
+ const zipCache=new Map(),stateCache=new Map();let manifestCache;
+ function safeLink(url,label){const a=document.createElement('a');a.textContent=label;a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a;}
+ function message(text){const e=get('searchError');e.textContent=text;e.hidden=!text;}
+ function labelState(code){return stateMap[code]||code||'the United States';}
+ function showError(text){message(text);get('results').hidden=true;}
+ for(const select of [get('state'),get('businessState')]) states.forEach(([code,name])=>{const o=document.createElement('option');o.value=code;o.textContent=name;select.appendChild(o);});
+ for(const cat of categories){for(const id of ['service','businessCategory']){const option=document.createElement('option');option.value=cat.id;option.textContent=cat.title;get(id).appendChild(option);}const button=document.createElement('button');button.type='button';button.className='category-card';const ico=document.createElement('span');ico.className='cat-icon';ico.setAttribute('aria-hidden','true');ico.textContent=cat.icon;const title=document.createElement('strong');title.textContent=cat.title;const desc=document.createElement('small');desc.textContent=cat.description;const arrow=document.createElement('span');arrow.className='cat-arrow';arrow.setAttribute('aria-hidden','true');arrow.textContent='→';button.append(ico,title,desc,arrow);button.addEventListener('click',()=>{get('service').value=cat.id;get('find-help').scrollIntoView({behavior:'smooth'});get('service').focus({preventScroll:true});});get('categoryCards').appendChild(button);}
+ get('year').textContent=new Date().getFullYear();
+ get('menuButton').addEventListener('click',()=>{const open=get('primaryNav').classList.toggle('open');get('menuButton').setAttribute('aria-expanded',String(open));get('menuButton').setAttribute('aria-label',open?'Close navigation':'Open navigation');});
+ document.querySelectorAll('#primaryNav a').forEach(el=>el.addEventListener('click',()=>{get('primaryNav').classList.remove('open');get('menuButton').setAttribute('aria-expanded','false');}));
+ get('fontToggle').addEventListener('click',()=>{const large=document.body.classList.toggle('large-text');get('fontToggle').setAttribute('aria-pressed',String(large));});
+ function withTimeout(url,ms=13000){const ac=new AbortController();const t=setTimeout(()=>ac.abort(),ms);return fetch(url,{signal:ac.signal,cache:'no-store'}).then(res=>{if(!res.ok)throw Error('HTTP '+res.status);return res.json();}).finally(()=>clearTimeout(t));}
+ async function lookupZip(zip){if(zipCache.has(zip))return zipCache.get(zip);const data=await withTimeout('https://api.zippopotam.us/us/'+encodeURIComponent(zip),9500);const first=(data.places||[])[0];if(!first)throw Error('ZIP code not recognized');const loc={lat:Number(first.latitude),lng:Number(first.longitude),state:data['state abbreviation']||first['state abbreviation']||'',city:first['place name']||'',zip};if(!Number.isFinite(loc.lat)||!Number.isFinite(loc.lng))throw Error('ZIP has no map coordinates');zipCache.set(zip,loc);return loc;}
+ function distanceMiles(a,b){const rad=Math.PI/180,x=(b.lat-a.lat)*rad,y=(b.lng-a.lng)*rad;const h=Math.sin(x/2)**2+Math.cos(a.lat*rad)*Math.cos(b.lat*rad)*Math.sin(y/2)**2;return 3958.8*2*Math.asin(Math.min(1,Math.sqrt(h)));}
+ function rfield(rec,...names){const fields={};for(const [k,v] of Object.entries(rec||{}))fields[k.toLowerCase().replace(/[^a-z0-9]/g,'')]=v;for(const name of names){const val=fields[name.toLowerCase().replace(/[^a-z0-9]/g,'')];if(val!==undefined&&val!==null&&String(val).trim()!=='')return String(val).trim();}return '';}
+ function normalizeProvider(rec,cat){const name=rfield(rec,'name','Provider Name','Facility Name','Agency Name','HHA Name');const state=rfield(rec,'state','provider_state').toUpperCase();const rawZip=rfield(rec,'zip','ZIP Code','Zipcode','Provider ZIP Code').replace(/\D/g,'').slice(0,5);const zip=rawZip?rawZip.padStart(5,'0'):'';const address=rfield(rec,'address','provider_address','address_line_1','street_address','street');const city=rfield(rec,'city','citytown','city/town','provider_city');const phone=rfield(rec,'phone','telephone_number','provider_phone_number');const cmsId=rfield(rec,'cms_ccn','cms_certification_number_ccn','federal_provider_number','provider_number');const latitude=parseFloat(rfield(rec,'latitude')),longitude=parseFloat(rfield(rec,'longitude'));if(!name||!stateMap[state]||!/^\d{5}$/.test(zip))return null;return {name,state,zip,city,address,phone,cmsId,category:cat.cmsType,source:cat.cms,lat:Number.isFinite(latitude)?latitude:null,lng:Number.isFinite(longitude)?longitude:null,listingStatus:rfield(rec,'listing_status')||'cms_public_record',sourceUpdated:rfield(rec,'source_last_modified')};}
+ async function readManifest(){if(manifestCache!==undefined)return manifestCache;try{manifestCache=await withTimeout('data/manifest.json',2500);}catch(_){manifestCache=null;}return manifestCache;}
+ async function localProviders(state,cat){const manifest=await readManifest();if(!manifest)return null;if(!manifest.complete_national_import)return null;let rows=stateCache.get(state);if(!rows){try{rows=await withTimeout('data/states/'+state+'.json',10000);stateCache.set(state,rows);}catch(_){return null;}}return rows.filter(r=>r.source_dataset_id===cat.cms||r.category===cat.cmsType).map(r=>normalizeProvider(r,cat)).filter(Boolean);}
+ async function cmsProviders(state,cat){const url='https://data.cms.gov/provider-data/api/1/datastore/query/'+cat.cms+'/0';const limit=1500,raw=[];for(let offset=0;offset<6000;offset+=limit){const params=new URLSearchParams();params.set('conditions[0][property]','state');params.set('conditions[0][value]',state);params.set('conditions[0][operator]','=');params.set('limit',String(limit));params.set('offset',String(offset));const data=await withTimeout(url+'?'+params.toString(),15000);const rows=Array.isArray(data)?data:(data.results||data.data||[]);if(!Array.isArray(rows))throw Error('CMS response format changed');raw.push(...rows);if(rows.length<limit)break;}
+ return raw.map(r=>normalizeProvider(r,cat)).filter(r=>r&&r.state===state);}
+ async function providerRecords(state,cat){const local=await localProviders(state,cat);if(local!==null)return {rows:local,source:'stored CMS snapshot'};try{return {rows:await cmsProviders(state,cat),source:'live CMS public data'};}catch(e){return {rows:[],source:'unavailable',error:e.message};}}
+ function addResourceCard(key,root){const r=resourceData[key],item=document.createElement('div');item.className='result-item';const type=document.createElement('small');type.textContent=r.type;const name=document.createElement('strong');name.textContent=r.title;const desc=document.createElement('p');desc.textContent=r.description;item.append(type,name,desc,safeLink(r.url,'Open official resource ↗'));root.append(item);}
+ function addStateProgramCards(code,zip,root){
+  if(!code)return;
+  const stateName=labelState(code);
+  const programs=[
+   {kind:'OFFICIAL STATE/LOCAL AGING NETWORK',title:'Area Agencies on Aging — '+stateName,
+    body:'Find aging and caregiver programs serving '+stateName+(zip?' and ZIP '+zip:'')+'.',
+    url:'https://eldercare.acl.gov/resources?state='+encodeURIComponent(code)+(zip?'&zipcode='+encodeURIComponent(zip):'')},
+   {kind:'MEDICARE COUNSELING BY STATE',title:'SHIP — '+stateName,
+    body:'Select '+stateName+' to find your State Health Insurance Assistance Program for free Medicare counseling.',
+    url:'https://www.shiphelp.org/ships/'},
+   {kind:'OFFICIAL MEDICAID STATE DIRECTORY',title:'Medicaid and CHIP — '+stateName,
+    body:'Select '+stateName+' on the official state Medicaid and CHIP profiles website.',
+    url:'https://www.medicaid.gov/state-overviews/state-profiles'}
+  ];
+  for(const r of programs){const card=document.createElement('div');card.className='result-item';const kind=document.createElement('small');kind.textContent=r.kind;const title=document.createElement('strong');title.textContent=r.title;const desc=document.createElement('p');desc.textContent=r.body;card.append(kind,title,desc,safeLink(r.url,'Open state program finder ↗'));root.prepend(card);}
+ }
+ function renderProviders(){const root=get('providerCards');root.replaceChildren();const list=allMatches.slice(0,moreCount);for(const p of list){const item=document.createElement('article');item.className='provider-card';const name=document.createElement('strong');name.textContent=p.name;const tags=document.createElement('div');tags.className='provider-meta';const badge=document.createElement('span');badge.className='source-badge';badge.textContent='CMS-listed public record';const typ=document.createElement('span');typ.className='provider-type';typ.textContent=p.category;tags.append(badge,typ);const addr=document.createElement('p');addr.className='provider-address';addr.textContent=[p.address,p.city,p.state,p.zip].filter(Boolean).join(', ');const links=document.createElement('div');links.className='provider-links';const mapQuery=[p.name,p.address,p.city,p.state,p.zip].filter(Boolean).join(' ');links.append(safeLink('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(mapQuery),'Map & directions ↗'));
+ if(p.phone){const tel=document.createElement('a');tel.href='tel:'+p.phone.replace(/[^+\d]/g,'');tel.textContent='Call '+p.phone;links.append(tel);}
+ links.append(safeLink('https://data.cms.gov/provider-data/dataset/'+encodeURIComponent(p.source),'View federal data ↗'));
+ const report=document.createElement('a');report.textContent='Report incorrect listing';report.href='mailto:info@peakhorizonventures.llc?subject='+encodeURIComponent('Senior directory listing correction: '+p.name)+'&body='+encodeURIComponent('Please review this public-source listing:\n'+p.name+'\n'+[p.address,p.city,p.state,p.zip].join(', ')+'\nCMS dataset: '+p.source+'\n\nCorrection details: ');links.append(report);
+ item.append(name,tags,addr);
+ if(Number.isFinite(p.miles)){const dis=document.createElement('span');dis.className='provider-distance';dis.textContent='Approx. '+p.miles.toFixed(1)+' miles away';item.append(dis);}
+ const disclosure=document.createElement('p');disclosure.className='provider-disclosure';disclosure.textContent='Listed in CMS data. License, current availability and service quality not independently checked.';item.append(disclosure,links);root.append(item);}
+ get('moreProviders').hidden=allMatches.length<=moreCount;
+ get('moreProviders').textContent='Show more providers ('+(allMatches.length-moreCount)+' remaining)';}
+ // Geocoding is needed for approximate radius matching when federal records include no coordinates.
+ // To avoid exhausting public APIs, use only a capped set of candidate ZIPs while the full census-derived offline index is being populated.
+ async function fillApproxCoords(records,location){const wanted=records.filter(r=>!Number.isFinite(r.lat)&&r.zip && (r.zip===location.zip||r.zip.slice(0,3)===(location.zip||'').slice(0,3) || (r.city&&location.city&&r.city.toLowerCase()===location.city.toLowerCase())));const zips=[...new Set(wanted.map(r=>r.zip))].slice(0,45);let pos=0;async function worker(){while(pos<zips.length){const zip=zips[pos++];try{zipCache.set(zip,await lookupZip(zip));}catch(_){/* retain source listing without coordinates */}}}await Promise.all(Array.from({length:8},worker));for(const r of records){const c=zipCache.get(r.zip);if(c&&(!Number.isFinite(r.lat)||!Number.isFinite(r.lng))){r.lat=c.lat;r.lng=c.lng;r.isZipCentroid=true;}}}
+ async function search(ev){if(ev)ev.preventDefault();const run=++querySerial,cat=categories.find(c=>c.id===get('service').value),zip=get('zip').value.trim(),selected=get('state').value,radius=Number(get('radius').value),btn=get('findButton');message('');if(!cat){showError('Please choose a service category first.');get('service').focus();return;}if(zip&&!/^\d{5}$/.test(zip)){showError('Please enter a five-digit ZIP code.');return;}
+ btn.disabled=true;btn.textContent='Searching…';let place=null,code=selected;
+ try{
+  if(currentLocation&&currentLocation.state&&(!zip||zip===currentLocation.zip)){place=currentLocation;code=code||currentLocation.state;}else if(zip){try{place=await lookupZip(zip);if(code&&place.state&&place.state!==code){showError('ZIP '+zip+' is in '+labelState(place.state)+', not '+labelState(code)+'. Please correct the state or ZIP code.');return;}code=place.state||code;}catch(e){if(!code){showError('We could not locate that ZIP code. Please select a state or try again.');return;}/* exact ZIP fallback */place={zip,lat:null,lng:null,state:code};}}
+  else if(currentLocation){place=currentLocation;code=code||currentLocation.state;}
+  if(!code&&!zip){get('resultsDescription').textContent='Select a state or enter a ZIP code to see local providers; you can still use these official nationwide resources.';}
+  const locName=zip?'near ZIP '+zip:currentLocation&&place===currentLocation?'near your current location':code?'in '+labelState(code):'nationwide';
+  get('resultsTitle').textContent=cat.title+' — '+locName;
+  get('resultsDescription').textContent=code?'Showing official resources plus source-listed providers when available. Nearby distances are approximate.':'Choose a state or ZIP code to narrow local results.';
+  get('resultCards').replaceChildren();cat.resources.forEach(k=>addResourceCard(k,get('resultCards')));addStateProgramCards(code,zip,get('resultCards'));if(cat.id==='medicare'){const guideLink=document.createElement('a');guideLink.className='result-item';guideLink.href='#compare-medicare';guideLink.innerHTML='<small>OUR INDEPENDENT MEDICARE GUIDE</small><strong>Compare Medicare without the confusion</strong><p>Step-by-step Medicare options, your own cost worksheet, and free official resources.</p><span class="resource-link">Open comparison guide →</span>';get('resultCards').prepend(guideLink);}
+  const mapPlace=zip||((place&&Number.isFinite(place.lat))?place.lat+','+place.lng:labelState(code));get('mapSearch').href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(cat.maps+' near '+mapPlace);
+  get('copyZip').hidden=!zip;get('copyZip').dataset.zip=zip;
+  get('providerSection').hidden=!Boolean(cat.cms&&code);get('providerCards').replaceChildren();allMatches=[];moreCount=10;get('moreProviders').hidden=true;
+  get('results').hidden=false;get('results').scrollIntoView({behavior:'smooth',block:'start'});
+  if(!cat.cms||!code){if(cat.cms&&!code)get('resultsDescription').textContent='To search nearby care providers, please select a state, enter a ZIP code or use your location. National resources are shown below.';return;}
+  get('providerStatus').textContent='Checking the CMS source for '+labelState(code)+'…';const outcome=await providerRecords(code,cat);if(run!==querySerial)return;
+  if(outcome.error){get('providerStatus').textContent='The CMS provider feed is unavailable right now. We cannot confirm local listings; use the official Medicare search link below.';return;}
+  let rows=outcome.rows;
+  if(place&&Number.isFinite(place.lat)&&Number.isFinite(place.lng)){
+   await fillApproxCoords(rows,place);
+   rows=rows.map(r=>({...r,miles:Number.isFinite(r.lat)&&Number.isFinite(r.lng)?distanceMiles(place,r):null})).filter(r=>Number.isFinite(r.miles)&&r.miles<=radius).sort((a,b)=>a.miles-b.miles||a.name.localeCompare(b.name));
+  }else if(zip){rows=rows.filter(r=>r.zip===zip).sort((a,b)=>a.name.localeCompare(b.name));}
+  else rows.sort((a,b)=>a.city.localeCompare(b.city)||a.name.localeCompare(b.name));
+  const seen=new Set();allMatches=rows.filter(r=>{const key=[r.cmsId||r.name,r.address,r.state,r.zip].join('|').toUpperCase();if(seen.has(key))return false;seen.add(key);return true;});
+  const approx=place&&Number.isFinite(place.lat)?' within approximately '+radius+' miles':'';
+  get('providerStatus').textContent=allMatches.length?allMatches.length.toLocaleString()+' CMS-listed provider'+(allMatches.length===1?'':'s')+' found'+approx+' ('+outcome.source+').': 'No CMS-listed providers matched'+approx+'. Try a larger search radius, another category, or the official resource links below.';
+  if(place&&outcome.source==='live CMS public data')get('providerStatus').textContent+=' Live results without geocoded coordinates may be omitted until the full national import is completed.';
+  if(cat.id==='home-health'||cat.id==='hospice')get('providerStatus').textContent+=' Distance measures office location, NOT where care is provided. Confirm your ZIP is served on Medicare Care Compare.';
+  renderProviders();
+ }finally{if(run===querySerial){btn.disabled=false;btn.innerHTML='Find help <span aria-hidden="true">→</span>';}}
+ }
+ readManifest().then(m=>{if(m&&m.complete_national_import){get('importStats').textContent=Number(m.total_source_listings||0).toLocaleString()+' federal-source provider records imported across '+m.states_with_records+' states/DC. State licensing and business ownership are not independently verified.';}else{get('importStats').textContent='Local CMS provider search is in development. Official state programs are available now; source-listed provider results depend on CMS API access until the nationwide import finishes.';}});
+ get('serviceSearch').addEventListener('submit',ev=>{search(ev).catch(e=>showError('Search could not finish. Please retry or use the official resources.'));});
+ get('moreProviders').addEventListener('click',()=>{moreCount+=10;renderProviders();});
+ get('useLocation').addEventListener('click',async()=>{const btn=get('useLocation');message('');if(!navigator.geolocation){showError('Location is not supported here. Enter your ZIP code instead.');return;}btn.disabled=true;btn.textContent='⌖ Finding your location…';try{const pos=await new Promise((resolve,reject)=>navigator.geolocation.getCurrentPosition(resolve,reject,{timeout:14000,maximumAge:300000,enableHighAccuracy:false}));let state='',zip='',city='';try{const url='https://api.bigdatacloud.net/data/reverse-geocode-client?latitude='+pos.coords.latitude+'&longitude='+pos.coords.longitude+'&localityLanguage=en';const r=await withTimeout(url,9500);state=(r.principalSubdivisionCode||'').split('-').pop().toUpperCase();state=stateMap[state]?state:stateByName[(r.principalSubdivision||'').toLowerCase()]||'';zip=/^\d{5}$/.test(r.postcode||'')?r.postcode:'';city=r.city||r.locality||'';}catch(_){/* user may select state manually */}
+ currentLocation={lat:pos.coords.latitude,lng:pos.coords.longitude,state,zip,city};if(state)get('state').value=state;if(zip)get('zip').value=zip;else get('zip').value='';btn.textContent='✓ Location ready'+(city?' — '+city:'');if(!state){message('Location detected, but we could not identify your state. Choose a state to search local CMS records.');return;}if(get('service').value)await search();else message('Location ready. Choose a service and tap Find help.');}catch(_){message('Location permission was denied or unavailable. Enter a ZIP code instead.');btn.textContent='⌖ Use my location';}finally{btn.disabled=false;}});
+ get('state').addEventListener('change',()=>{currentLocation=null;});
+ get('zip').addEventListener('input',()=>{currentLocation=null;});
+ get('closeResults').addEventListener('click',()=>{get('results').hidden=true;get('service').focus();});
+ get('copyZip').addEventListener('click',async()=>{const zip=get('copyZip').dataset.zip;try{await navigator.clipboard.writeText(zip);get('copyZip').textContent='ZIP copied ✓';setTimeout(()=>get('copyZip').textContent='Copy ZIP code',1800);}catch(_){get('copyZip').textContent='ZIP: '+zip;}});
+ get('businessForm').addEventListener('submit',ev=>{ev.preventDefault();const name=get('businessName').value.trim(),email=get('businessEmail').value.trim(),cat=categories.find(c=>c.id===get('businessCategory').value),state=stateMap[get('businessState').value];if(!name||!email||!get('businessEmail').checkValidity()||!cat||!state){get('businessStatus').textContent='Please complete all required fields with a valid email address.';return;}const subject='Senior Directory — Request to Verify Business: '+name;const body='Hello Peak Horizons,\n\nPlease consider my organization for verification and a directory listing.\n\nOrganization: '+name+'\nContact: '+email+'\nService: '+cat.title+'\nState: '+state+'\n\nI understand business licenses and other applicable credentials must be checked before a verified badge can be applied.\n';get('businessStatus').textContent='Your email draft is ready. Please send it from your email app to submit your request.';window.location.href='mailto:info@peakhorizonventures.llc?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);});
+})();
+
+</script>
+
+<script>
+/* Medicare comparison guide: user-provided planning data stays in memory only. */
+(()=>{
+  'use strict';
+  const $=id=>document.getElementById(id);
+  const form=$('medicareForm');if(!form)return;
+  const stateSelect=$('medicareState');
+  const otherState=$('state');
+  [...otherState.options].filter(o=>o.value).forEach(o=>{const n=document.createElement('option');n.value=o.value;n.textContent=o.textContent;stateSelect.appendChild(n);});
+  const guide=$('medicareGuide'),guideTitle=$('medicareGuideTitle'),guideIntro=$('medicareGuideIntro'),guideList=$('medicareGuideList'),error=$('medicareError');
+  const types={
+    all:['All Medicare coverage paths','Compare Original Medicare plus optional Part D/Medigap with Medicare Advantage. These are different approaches, and you generally cannot keep both Advantage and Medigap.'],
+    original:['Original Medicare (Parts A and B)','Review access to Medicare-participating providers, separate Part D prescription coverage, and how Medicaid or Medigap might help with cost sharing.'],
+    medigap:['Medicare Supplement Insurance (Medigap)','Compare the same standardized plan letter across all local selling companies, check premiums and confirm your enrollment rights. Medigap complements Original Medicare, not Advantage.'],
+    dual:['Medicare + Medicaid (dual coverage)','Determine whether you have full Medicaid or a Medicare Savings Program; then check D-SNP availability and how your Medicare and Medicaid benefits will work together.'],
+    advantage:['Medicare Advantage (Part C)','Compare Advantage plans by provider networks, copays, drug coverage, annual medical out-of-pocket maximums and other benefits.'],
+    drugs:['Prescription drug (Part D) plans','Enter every prescription, dosage and preferred pharmacy on Medicare.gov. Then compare estimated total yearly costs, not only the monthly premium.']
+  };
+  const priorityItems={
+    balanced:['Compare the total yearly estimated cost, not just the advertised premium.','Verify your providers and prescriptions with the insurer before making changes.'],
+    doctors:['List your primary doctor, specialists and hospitals; verify that they are in-network.','If you travel or see providers in more than one state, review out-of-area coverage carefully.'],
+    medications:['Enter exact drug names, strengths and quantities in the official Plan Finder.','Check formularies, drug tiers, prior authorization and your preferred pharmacy.'],
+    costs:['Compare annual plan premiums, expected copays, prescription costs and deductibles.','Check medical out-of-pocket maximums and whether Medicare Savings Programs can help.'],
+    travel:['Confirm non-emergency care availability away from home and any service-area limits.','Compare Original Medicare’s nationwide provider acceptance against Advantage network rules.'],
+    extra:['Check annual dollar limits and dental networks—not just whether a benefit is advertised.','Review coverage rules for hearing aids, eyewear and transportation if offered.'],
+    savings:['Check whether you qualify for Medicare Savings Programs or Part D Extra Help.','For Part B giveback, confirm the exact plan, amount and effect on total yearly costs.']
+  };
+  function setMessage(message){error.hidden=!message;error.textContent=message||'';}
+  function readLocation(){
+    const zip=$('medicareZip').value.trim(),st=stateSelect.value;
+    if(zip && !/^\d{5}$/.test(zip))return {error:'Enter a valid five-digit ZIP code, or leave the ZIP box empty.'};
+    return {zip,state:st};
+  }
+  form.addEventListener('submit',e=>{
+    e.preventDefault();const location=readLocation();if(location.error){setMessage(location.error);return;}setMessage('');
+    const type=$('medicareType').value,priority=$('medicarePriority').value;
+    const stateName=stateSelect.selectedOptions[0]?.textContent||'';
+    const where=location.zip?' in ZIP '+location.zip:location.state?' in '+stateName:'';
+    guideTitle.textContent=types[type][0]+(where?' — '+where:'');
+    guideIntro.textContent=types[type][1]+' Use Medicare.gov to see actual available plans'+where+'.';
+    const officialLink=guide.querySelector('.medicare-guide-links a:first-child');
+    if(type==='medigap') { officialLink.href='https://www.medicare.gov/medigap-supplemental-insurance-plans/'; officialLink.textContent='Find every local Medigap insurer on Medicare.gov ↗'; }
+    else { officialLink.href='https://www.medicare.gov/plan-compare/'; officialLink.textContent='See all locally available plans on Medicare.gov ↗'; }
+    guideList.replaceChildren();
+    const checks=[...priorityItems[priority]];
+    if(type==='medigap')checks.push('Compare the same plan letter (for example, G or N) across insurers offering that letter in your ZIP.','Review your six-month Medigap enrollment window, your age and state-specific guaranteed-issue rights.','Remember that Medigap does not work with Medicare Advantage or replace Part D.');
+    if(type==='dual')checks.push('Ask your state Medicaid agency whether you have full Medicaid, QMB, SLMB, QI or another category.','Verify that any D-SNP accepts your Medicaid category and coordinates with your state Medicaid plan.','Check your doctors, pharmacies, drugs and any D-SNP network limitations.');
+    const medicaidStatus=$('medicareDualStatus').value;
+    if(medicaidStatus==='full')checks.push('You indicated full Medicaid benefits. Check how your state coordinates benefits; do not buy or drop Medigap without qualified advice.');
+    if(medicaidStatus==='partial')checks.push('You indicated a Medicare Savings Program. Determine your specific eligibility category; not every D-SNP accepts partial dual members.');
+    if(medicaidStatus==='unsure' && type==='dual')checks.push('If you are unsure about your Medicaid status, contact the state Medicaid agency before comparing dual-eligible plans.');
+    checks.push('Review the current plan documents, all available insurers in your ZIP, and the dates when you can enroll or switch coverage.','Ask a free SHIP counselor for unbiased help before changing coverage.');
+    checks.forEach(text=>{const li=document.createElement('li');li.textContent=text;guideList.appendChild(li);});
+    guide.hidden=false;guide.focus({preventScroll:true});guide.scrollIntoView({behavior:'smooth',block:'start'});
+  });
+  $('medicareReuseZip').addEventListener('click',()=>{
+    const zip=$('zip').value.trim(),state=otherState.value;
+    if(!zip&&!state){setMessage('No ZIP or state has been entered in the directory search above. You can enter one here instead.');return;}
+    $('medicareZip').value=zip;stateSelect.value=state;setMessage('ZIP and state copied from the directory search. Choose your priorities and tap Build my comparison guide.');
+  });
+  $('medicareUseLocation').addEventListener('click',async()=>{
+    const button=$('medicareUseLocation');setMessage('');
+    if(!navigator.geolocation){setMessage('Your browser does not support location. Please enter your ZIP code.');return;}
+    button.disabled=true;button.textContent='Finding location…';
+    try{
+      const position=await new Promise((resolve,reject)=>navigator.geolocation.getCurrentPosition(resolve,reject,{timeout:12000,enableHighAccuracy:false,maximumAge:300000}));
+      const u='https://api.bigdatacloud.net/data/reverse-geocode-client?latitude='+encodeURIComponent(position.coords.latitude)+'&longitude='+encodeURIComponent(position.coords.longitude)+'&localityLanguage=en';
+      const response=await fetch(u);if(!response.ok)throw Error('Location service unavailable');const d=await response.json();
+      const postal=String(d.postcode||'');const state=String(d.principalSubdivisionCode||'').split('-').pop().toUpperCase();
+      if(/^\d{5}$/.test(postal))$('medicareZip').value=postal;
+      if([...stateSelect.options].some(o=>o.value===state))stateSelect.value=state;
+      if(!/^\d{5}$/.test(postal)&&!stateSelect.value){throw Error('Could not determine your ZIP or state');}
+      setMessage('Location found. Please check that the ZIP and state are correct before comparing.');
+    }catch(_){setMessage('Location could not be identified. Enter a ZIP code or state manually.');}
+    finally{button.disabled=false;button.textContent='⌖ Use my location';}
+  });
+  const inputs=[...document.querySelectorAll('.medicare-number')];
+  const money=n=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:2}).format(n);
+  function costCalc(plan){
+    const fields=inputs.filter(el=>el.dataset.plan===plan);const nums={};let filled=false;
+    for(const input of fields){const raw=input.value.trim();if(raw){filled=true;}const val=raw===''?0:Number(raw);if(!Number.isFinite(val)||val<0){$("medicareTotal"+plan).textContent='Check numbers';return;}nums[input.dataset.cost]=val;}
+    $("medicareTotal"+plan).textContent=filled?money(12*(nums.premium||0)+12*(nums.rx||0)+(nums.care||0)+(nums.other||0)):'—';
+  }
+  inputs.forEach(i=>i.addEventListener('input',()=>{costCalc('A');costCalc('B');}));
+  $('medicareClearCosts').addEventListener('click',()=>{inputs.forEach(i=>i.value='');costCalc('A');costCalc('B');});
+  const checkboxes=[...document.querySelectorAll('#medicareChecklist input[type=checkbox]')];
+  checkboxes.forEach(ch=>ch.addEventListener('change',()=>{const count=checkboxes.filter(x=>x.checked).length;$('medicareProgress').textContent=count+' of '+checkboxes.length+' checks completed';}));
+})();
+</script>
+
 </body></html>
