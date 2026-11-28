@@ -27,3 +27,16 @@ Test preview on actual iPhone/iPad, validate ZIP API with real single/multi-coun
 - A persistent local inventory count distinguishes general enrollment and special eligibility. Reset clears filters and restores every local MA plan. Search accepts any carrier or plan ID. Special eligibility is explicitly marked and SNP plans follow general enrollment plans in priority/combined cost ranking; field sorts still compare all records.
 - Independently compared the embedded MA/MA-PD/SNP plan-area keys against the supplied November 2026 CMS 2027 Landscape CSV: 128,694 records; zero missing or extra keys. This is not a live enrollment or network verification. Broomfield County: 58 records, 32 general enrollment, 26 special needs plans. No plan data changed.
 - No production deployment performed. ZIP-to-county API, current service area, plan eligibility, benefits, networks and production compliance still require verification.
+
+## Version 21 — simplified comparison results
+- Displays the first three matching plans, ordered by the existing selected sort and ranking logic. The full local inventory count remains visible. Show me more reveals three additional plans each time; Show fewer plans returns to three. Search, sorting, coverage category and county changes reset the display to three without changing the underlying data.
+- Clear filters restores all local Medicare Advantage records in the initial sort order, clears the name/ID search and confirmed-network-only filter, and retains questionnaire answers and cost assumptions. Clear & start over removes the comparison and resets questionnaire answers; Clear answers is also available within the questionnaire.
+- Main plan cards show premium, medical deductible, Part B giveback, medical out-of-pocket maximum and drug deductible when applicable. Extra costs and benefits are available in expandable details. No CMS data or ranking logic changed.
+- Local mobile-size Chromium test with external network requests blocked and manual Broomfield County selection: 3 → 6 → 9 → 3 results, exact plan ID search, category and filter reset, all 58 local records accessible, full reset and a fresh comparison. Embedded CMS JSON is byte-for-byte unchanged from Version 20. No page JavaScript errors during this test. Live deployment, iPhone Safari/Chrome and current CMS/provider verification remain outstanding. Testing preview only.
+
+
+## Version 22 — simplified opening screen
+
+- Compact four-choice homepage: Compare Medicare plans, Help with medical bills, Find senior services, Free resources. Medicare is visually primary. Removed oversized illustration and duplicate hero messaging.
+- Only the requested service section opens; prominent Back to home link, browser back/forward, and direct section links remain available. Existing service directory, financial assistance, resources, business, and policy pages are retained.
+- Version 21 three-plan paging and reset controls and embedded 2027 CMS plan data retained unchanged. This remains a testing preview; live ZIP/county, benefits, eligibility, provider networks and production compliance are not verified by this design change.
