@@ -1,0 +1,12 @@
+{
+  "name": "senior-horizons-api",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "keep_vars": true,
+  "observability": {
+    "enabled": false
+  },
+  "vars": {
+    "CMS_REDIRECT_URI": "https://senior-horizons-api.dark-hall-940a.workers.dev/callback"
+  }
+}
