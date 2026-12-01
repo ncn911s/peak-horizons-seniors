@@ -1,3 +1,4 @@
+// Initial Cloudflare Git deployment: sandbox-only smoke test.
 // Senior Horizons: synthetic CMS Blue Button v2 smoke test only.
 const BASE = 'https://sandbox.bluebutton.cms.gov/v2';
 const CALLBACK = 'https://senior-horizons-api.dark-hall-940a.workers.dev/callback';
