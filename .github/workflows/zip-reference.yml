@@ -1,0 +1,32 @@
+name: Build ZIP reference (staging only)
+on:
+  push:
+    branches: [launch-zip-county-fix]
+    paths: ['.github/workflows/zip-reference.yml', 'tools/build-zip-counties.mjs']
+permissions:
+  contents: write
+jobs:
+  build:
+    if: github.ref == 'refs/heads/launch-zip-county-fix'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node tools/build-zip-counties.mjs --self-test
+      - name: Retrieve documented bulk geography reference
+        env:
+          # The fallback is the publicly documented, rate-limited CMS test key.
+          # Used only for one bulk download in staging, never in consumer code.
+          CMS_MARKETPLACE_API_KEY: ${{ secrets.CMS_MARKETPLACE_API_KEY || 'd687412e7b53146b2631dc01974ad0a4' }}
+        run: node tools/build-zip-counties.mjs
+      - name: Save validated reference to staging branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add zip-counties.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Add validated 2027 ZIP geography reference (staging)"
+          git push origin HEAD:launch-zip-county-fix
