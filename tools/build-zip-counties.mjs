@@ -21,8 +21,8 @@ export function parseBulk(data){
   const name=node.county_name??node.countyName??countyObj.name??countyObj.county_name??node.name??(typeof node.county==='string'?node.county:null);
   const zipList=node.zipcodes??node.zip_codes??node.zips??node.zipCodes;
   if(Array.isArray(zipList)){
-   // This release covers the 50 states and DC; exclude known territory FIPS prefixes.
-   if(['60','66','69','72','78'].includes(countyFips.slice(0,2)))return;
+   // This release covers the 50 states and DC; exclude territories and freely associated states outside scope.
+   if(['60','64','66','68','69','70','72','74','78'].includes(countyFips.slice(0,2)))return;
    if(!state||typeof name!=='string'||!name.trim()||!byFips[countyFips.slice(0,2)]||declared&&declared!==state)throw Error('Unexpected county record (public schema only): '+JSON.stringify({keys:Object.keys(node),countyKeys:Object.keys(countyObj),state,declared,countyFips,nameType:typeof name,zipCount:zipList.length,firstZipType:typeof zipList[0]}));
    for(const value of zipList){
     const zip=normalizeZip(typeof value==='object'&&value!==null?value.zipcode??value.zip_code??value.zip:value);
