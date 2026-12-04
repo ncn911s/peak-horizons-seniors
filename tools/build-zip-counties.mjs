@@ -14,15 +14,16 @@ export function parseBulk(data){
  function walk(node,parentState=''){
   if(Array.isArray(node)){for(const n of node)walk(n,parentState);return;}
   if(!node||typeof node!=='object')return;
-  const countyFips=String(node.fips??node.countyfips??node.county_fips??'').padStart(5,'0');
-  const declared=[node.state,node.abbrev,node.state_abbrev,node.state_code,parentState].find(x=>states.includes(x));
+  const countyObj=node.county&&typeof node.county==='object'?node.county:{};
+  const countyFips=String(node.fips??node.countyfips??node.county_fips??node.fips_code??node.countyFips??countyObj.fips??countyObj.county_fips??countyObj.fips_code??'').padStart(5,'0');
+  const declared=[node.state,node.abbrev,node.state_abbrev,node.state_code,countyObj.state,countyObj.state_code,parentState].find(x=>states.includes(x));
   const state=byFips[countyFips.slice(0,2)]||declared||'';
-  const name=node.county_name??node.countyName??node.name??(typeof node.county==='string'?node.county:null);
+  const name=node.county_name??node.countyName??countyObj.name??countyObj.county_name??node.name??(typeof node.county==='string'?node.county:null);
   const zipList=node.zipcodes??node.zip_codes??node.zips??node.zipCodes;
   if(Array.isArray(zipList)){
-   if(!state||typeof name!=='string'||!name.trim()||!byFips[countyFips.slice(0,2)]||declared&&declared!==state)throw Error('Unexpected county record; inspect source schema before publishing');
+   if(!state||typeof name!=='string'||!name.trim()||!byFips[countyFips.slice(0,2)]||declared&&declared!==state)throw Error('Unexpected county record (public schema only): '+JSON.stringify({keys:Object.keys(node),countyKeys:Object.keys(countyObj),state,declared,countyFips,nameType:typeof name,zipCount:zipList.length,firstZipType:typeof zipList[0]}));
    for(const value of zipList){
-    const zip=normalizeZip(typeof value==='object'&&value!==null?value.zipcode??value.zip:value);
+    const zip=normalizeZip(typeof value==='object'&&value!==null?value.zipcode??value.zip_code??value.zip:value);
     if(!zip)throw Error('Unexpected ZIP value; inspect source schema before publishing');
     if(!result.has(zip))result.set(zip,new Map());
     result.get(zip).set(countyFips,{state,name:name.trim(),fips:countyFips});
