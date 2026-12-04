@@ -21,6 +21,8 @@ export function parseBulk(data){
   const name=node.county_name??node.countyName??countyObj.name??countyObj.county_name??node.name??(typeof node.county==='string'?node.county:null);
   const zipList=node.zipcodes??node.zip_codes??node.zips??node.zipCodes;
   if(Array.isArray(zipList)){
+   // This release covers the 50 states and DC; exclude known territory FIPS prefixes.
+   if(['60','66','69','72','78'].includes(countyFips.slice(0,2)))return;
    if(!state||typeof name!=='string'||!name.trim()||!byFips[countyFips.slice(0,2)]||declared&&declared!==state)throw Error('Unexpected county record (public schema only): '+JSON.stringify({keys:Object.keys(node),countyKeys:Object.keys(countyObj),state,declared,countyFips,nameType:typeof name,zipCount:zipList.length,firstZipType:typeof zipList[0]}));
    for(const value of zipList){
     const zip=normalizeZip(typeof value==='object'&&value!==null?value.zipcode??value.zip_code??value.zip:value);
@@ -51,6 +53,7 @@ if(process.argv.includes('--self-test')){
  assert.equal(rows['80021'].length,2);
  assert.equal(rows['01001'][0].state,'MA');
  assert.equal(rows['01002'][0].state,'MA');
+ assert.deepEqual(parseBulk([{fips:'60050',name:'Territory test',zips:['96799']}]),{});
  assert.throws(()=>parseBulk([{fips:'08014',name:'Broomfield',zipcodes:['bad']}]));
  assert.throws(()=>validate(rows));
  console.log('ZIP importer fixture tests passed; no live data tested.');
